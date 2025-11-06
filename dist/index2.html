@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-astro-cid-5behfzqs>
   <!--begin::Head-->
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
@@ -69,11 +69,160 @@
       integrity="sha256-4MX+61mt9NVvvuPjUWdUdyfZfxSB1/Rf9WtqRHgG5S0="
       crossorigin="anonymous"
     />
+
+    <style>
+      #top-3d-card[data-astro-cid-5behfzqs] {
+        position: relative;
+        overflow: hidden;
+        border-radius: 0.5rem;
+        box-shadow: 0 1rem 3rem #0000004d;
+      }
+      #three-background[data-astro-cid-5behfzqs] {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        animation: gradient-shift 15s ease infinite;
+      }
+      @keyframes gradient-shift {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        to {
+          background-position: 0% 50%;
+        }
+      }
+      #particle-container[data-astro-cid-5behfzqs] {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        pointer-events: none;
+      }
+      .card-overlay[data-astro-cid-5behfzqs] {
+        position: relative;
+        z-index: 2;
+        background: #00000080;
+        padding: 3rem 0;
+      }
+      .particle[data-astro-cid-5behfzqs] {
+        position: absolute;
+        width: 4px;
+        height: 4px;
+        background: #0ffc;
+        border-radius: 50%;
+        pointer-events: none;
+        animation: particle-float 3s ease-out infinite;
+      }
+      @keyframes particle-float {
+        0% {
+          transform: translateY(0) scale(1);
+          opacity: 1;
+        }
+        to {
+          transform: translateY(-100px) scale(0);
+          opacity: 0;
+        }
+      }
+      .chat-button[data-astro-cid-5behfzqs] {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        border: none;
+        border-radius: 50%;
+        color: #fff;
+        font-size: 24px;
+        cursor: pointer;
+        box-shadow: 0 5px 15px #0000004d;
+        transition: all 0.3s ease;
+        z-index: 1000;
+      }
+      .chat-button[data-astro-cid-5behfzqs]:hover {
+        transform: scale(1.1) rotate(90deg);
+        box-shadow: 0 10px 25px #0006;
+      }
+      .chat-window[data-astro-cid-5behfzqs] {
+        position: fixed;
+        top: 0;
+        right: -400px;
+        width: 400px;
+        height: 100vh;
+        background: #fff;
+        box-shadow: -5px 0 25px #0003;
+        transition: right 0.3s ease;
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+      }
+      .chat-window[data-astro-cid-5behfzqs].open {
+        right: 0;
+      }
+      .chat-header[data-astro-cid-5behfzqs] {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: #fff;
+        padding: 1rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .chat-close[data-astro-cid-5behfzqs] {
+        background: none;
+        border: none;
+        color: #fff;
+        font-size: 20px;
+        cursor: pointer;
+      }
+      .chat-messages[data-astro-cid-5behfzqs] {
+        flex: 1;
+        padding: 1rem;
+        overflow-y: auto;
+      }
+      .message[data-astro-cid-5behfzqs] {
+        margin-bottom: 1rem;
+        padding: 0.75rem 1rem;
+        border-radius: 1rem;
+        max-width: 80%;
+      }
+      .message[data-astro-cid-5behfzqs].user {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: #fff;
+        margin-left: auto;
+        border-bottom-right-radius: 0.25rem;
+      }
+      .message[data-astro-cid-5behfzqs].bot {
+        background: #f1f3f5;
+        color: #495057;
+        margin-right: auto;
+        border-bottom-left-radius: 0.25rem;
+      }
+      .chat-input[data-astro-cid-5behfzqs] {
+        padding: 1rem;
+        border-top: 1px solid #dee2e6;
+      }
+      .chat-input[data-astro-cid-5behfzqs] input[data-astro-cid-5behfzqs] {
+        width: 100%;
+        padding: 0.75rem;
+        border: 1px solid #dee2e6;
+        border-radius: 2rem;
+        outline: none;
+      }
+    </style>
   </head>
 
-  <body class="layout-fixed sidebar-expand-lg bg-body-tertiary">
+  <body class="layout-fixed sidebar-expand-lg bg-body-tertiary" data-astro-cid-5behfzqs>
     <!--begin::App Wrapper-->
-    <div class="app-wrapper">
+    <div class="app-wrapper" data-astro-cid-5behfzqs>
       <!--begin::Header-->
       <nav class="app-header navbar navbar-expand bg-body">
         <!--begin::Container-->
@@ -762,20 +911,24 @@
       </aside>
       <!--end::Sidebar-->
       <!--begin::App Main-->
-      <main class="app-main">
+      <main class="app-main" data-astro-cid-5behfzqs>
         <!--begin::App Content Header-->
-        <div class="app-content-header">
+        <div class="app-content-header" data-astro-cid-5behfzqs>
           <!--begin::Container-->
-          <div class="container-fluid">
+          <div class="container-fluid" data-astro-cid-5behfzqs>
             <!--begin::Row-->
-            <div class="row">
-              <div class="col-sm-6">
-                <h3 class="mb-0">Dashboard v2</h3>
+            <div class="row" data-astro-cid-5behfzqs>
+              <div class="col-sm-6" data-astro-cid-5behfzqs>
+                <h3 class="mb-0" data-astro-cid-5behfzqs>Dashboard v2</h3>
               </div>
-              <div class="col-sm-6">
-                <ol class="breadcrumb float-sm-end">
-                  <li class="breadcrumb-item"><a href="#">Home</a></li>
-                  <li class="breadcrumb-item active" aria-current="page">Dashboard v2</li>
+              <div class="col-sm-6" data-astro-cid-5behfzqs>
+                <ol class="breadcrumb float-sm-end" data-astro-cid-5behfzqs>
+                  <li class="breadcrumb-item" data-astro-cid-5behfzqs>
+                    <a href="#" data-astro-cid-5behfzqs>Home</a>
+                  </li>
+                  <li class="breadcrumb-item active" aria-current="page" data-astro-cid-5behfzqs>
+                    Dashboard v2
+                  </li>
                 </ol>
               </div>
             </div>
@@ -783,22 +936,42 @@
           </div>
           <!--end::Container-->
         </div>
-        <div class="app-content">
+        <div class="app-content" data-astro-cid-5behfzqs>
           <!--begin::Container-->
-          <div class="container-fluid">
+          <div class="container-fluid" data-astro-cid-5behfzqs>
+            <!-- Full width card with 3D animation and particle effect -->
+            <div class="card mb-4" id="top-3d-card" data-astro-cid-5behfzqs>
+              <div class="card-body p-0" data-astro-cid-5behfzqs>
+                <!-- 3D Background with CSS -->
+                <div id="three-background" data-astro-cid-5behfzqs></div>
+                <!-- Particle mouse tracking effect -->
+                <div id="particle-container" data-astro-cid-5behfzqs></div>
+                <div class="card-overlay" data-astro-cid-5behfzqs>
+                  <div class="container-fluid p-5" data-astro-cid-5behfzqs>
+                    <h1 class="text-white fw-bold mb-3" data-astro-cid-5behfzqs>
+                      Welcome to AdminLTE Dashboard
+                    </h1>
+                    <p class="text-white fs-5" data-astro-cid-5behfzqs>
+                      Experience the future of dashboard design with 3D animations and interactive
+                      particle effects
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
             <!-- Info boxes -->
-            <div class="row">
-              <div class="col-12 col-sm-6 col-md-3">
-                <div class="info-box">
-                  <span class="info-box-icon text-bg-primary shadow-sm">
-                    <i class="bi bi-gear-fill"></i>
+            <div class="row" data-astro-cid-5behfzqs>
+              <div class="col-12 col-sm-6 col-md-3" data-astro-cid-5behfzqs>
+                <div class="info-box" data-astro-cid-5behfzqs>
+                  <span class="info-box-icon text-bg-primary shadow-sm" data-astro-cid-5behfzqs>
+                    <i class="bi bi-gear-fill" data-astro-cid-5behfzqs></i>
                   </span>
 
-                  <div class="info-box-content">
-                    <span class="info-box-text">CPU Traffic</span>
-                    <span class="info-box-number">
+                  <div class="info-box-content" data-astro-cid-5behfzqs>
+                    <span class="info-box-text" data-astro-cid-5behfzqs>CPU Traffic</span>
+                    <span class="info-box-number" data-astro-cid-5behfzqs>
                       10
-                      <small>%</small>
+                      <small data-astro-cid-5behfzqs>%</small>
                     </span>
                   </div>
                   <!-- /.info-box-content -->
@@ -806,15 +979,15 @@
                 <!-- /.info-box -->
               </div>
               <!-- /.col -->
-              <div class="col-12 col-sm-6 col-md-3">
-                <div class="info-box">
-                  <span class="info-box-icon text-bg-danger shadow-sm">
-                    <i class="bi bi-hand-thumbs-up-fill"></i>
+              <div class="col-12 col-sm-6 col-md-3" data-astro-cid-5behfzqs>
+                <div class="info-box" data-astro-cid-5behfzqs>
+                  <span class="info-box-icon text-bg-danger shadow-sm" data-astro-cid-5behfzqs>
+                    <i class="bi bi-hand-thumbs-up-fill" data-astro-cid-5behfzqs></i>
                   </span>
 
-                  <div class="info-box-content">
-                    <span class="info-box-text">Likes</span>
-                    <span class="info-box-number">41,410</span>
+                  <div class="info-box-content" data-astro-cid-5behfzqs>
+                    <span class="info-box-text" data-astro-cid-5behfzqs>Likes</span>
+                    <span class="info-box-number" data-astro-cid-5behfzqs>41,410</span>
                   </div>
                   <!-- /.info-box-content -->
                 </div>
@@ -825,30 +998,30 @@
               <!-- fix for small devices only -->
               <!-- <div class="clearfix hidden-md-up"></div> -->
 
-              <div class="col-12 col-sm-6 col-md-3">
-                <div class="info-box">
-                  <span class="info-box-icon text-bg-success shadow-sm">
-                    <i class="bi bi-cart-fill"></i>
+              <div class="col-12 col-sm-6 col-md-3" data-astro-cid-5behfzqs>
+                <div class="info-box" data-astro-cid-5behfzqs>
+                  <span class="info-box-icon text-bg-success shadow-sm" data-astro-cid-5behfzqs>
+                    <i class="bi bi-cart-fill" data-astro-cid-5behfzqs></i>
                   </span>
 
-                  <div class="info-box-content">
-                    <span class="info-box-text">Sales</span>
-                    <span class="info-box-number">760</span>
+                  <div class="info-box-content" data-astro-cid-5behfzqs>
+                    <span class="info-box-text" data-astro-cid-5behfzqs>Sales</span>
+                    <span class="info-box-number" data-astro-cid-5behfzqs>760</span>
                   </div>
                   <!-- /.info-box-content -->
                 </div>
                 <!-- /.info-box -->
               </div>
               <!-- /.col -->
-              <div class="col-12 col-sm-6 col-md-3">
-                <div class="info-box">
-                  <span class="info-box-icon text-bg-warning shadow-sm">
-                    <i class="bi bi-people-fill"></i>
+              <div class="col-12 col-sm-6 col-md-3" data-astro-cid-5behfzqs>
+                <div class="info-box" data-astro-cid-5behfzqs>
+                  <span class="info-box-icon text-bg-warning shadow-sm" data-astro-cid-5behfzqs>
+                    <i class="bi bi-people-fill" data-astro-cid-5behfzqs></i>
                   </span>
 
-                  <div class="info-box-content">
-                    <span class="info-box-text">New Members</span>
-                    <span class="info-box-number">2,000</span>
+                  <div class="info-box-content" data-astro-cid-5behfzqs>
+                    <span class="info-box-text" data-astro-cid-5behfzqs>New Members</span>
+                    <span class="info-box-number" data-astro-cid-5behfzqs>2,000</span>
                   </div>
                   <!-- /.info-box-content -->
                 </div>
@@ -859,87 +1032,138 @@
             <!-- /.row -->
 
             <!--begin::Row-->
-            <div class="row">
-              <div class="col-md-12">
-                <div class="card mb-4">
-                  <div class="card-header">
-                    <h5 class="card-title">Monthly Recap Report</h5>
+            <div class="row" data-astro-cid-5behfzqs>
+              <div class="col-md-12" data-astro-cid-5behfzqs>
+                <div class="card mb-4" data-astro-cid-5behfzqs>
+                  <div class="card-header" data-astro-cid-5behfzqs>
+                    <h5 class="card-title" data-astro-cid-5behfzqs>Monthly Recap Report</h5>
 
-                    <div class="card-tools">
-                      <button type="button" class="btn btn-tool" data-lte-toggle="card-collapse">
-                        <i data-lte-icon="expand" class="bi bi-plus-lg"></i>
-                        <i data-lte-icon="collapse" class="bi bi-dash-lg"></i>
+                    <div class="card-tools" data-astro-cid-5behfzqs>
+                      <button
+                        type="button"
+                        class="btn btn-tool"
+                        data-lte-toggle="card-collapse"
+                        data-astro-cid-5behfzqs
+                      >
+                        <i data-lte-icon="expand" class="bi bi-plus-lg" data-astro-cid-5behfzqs></i>
+                        <i
+                          data-lte-icon="collapse"
+                          class="bi bi-dash-lg"
+                          data-astro-cid-5behfzqs
+                        ></i>
                       </button>
-                      <div class="btn-group">
+                      <div class="btn-group" data-astro-cid-5behfzqs>
                         <button
                           type="button"
                           class="btn btn-tool dropdown-toggle"
                           data-bs-toggle="dropdown"
+                          data-astro-cid-5behfzqs
                         >
-                          <i class="bi bi-wrench"></i>
+                          <i class="bi bi-wrench" data-astro-cid-5behfzqs></i>
                         </button>
-                        <div class="dropdown-menu dropdown-menu-end" role="menu">
-                          <a href="#" class="dropdown-item">Action</a>
-                          <a href="#" class="dropdown-item">Another action</a>
-                          <a href="#" class="dropdown-item"> Something else here </a>
-                          <a class="dropdown-divider"></a>
-                          <a href="#" class="dropdown-item">Separated link</a>
+                        <div
+                          class="dropdown-menu dropdown-menu-end"
+                          role="menu"
+                          data-astro-cid-5behfzqs
+                        >
+                          <a href="#" class="dropdown-item" data-astro-cid-5behfzqs>Action</a>
+                          <a href="#" class="dropdown-item" data-astro-cid-5behfzqs
+                            >Another action</a
+                          >
+                          <a href="#" class="dropdown-item" data-astro-cid-5behfzqs>
+                            Something else here
+                          </a>
+                          <a class="dropdown-divider" data-astro-cid-5behfzqs></a>
+                          <a href="#" class="dropdown-item" data-astro-cid-5behfzqs
+                            >Separated link</a
+                          >
                         </div>
                       </div>
-                      <button type="button" class="btn btn-tool" data-lte-toggle="card-remove">
-                        <i class="bi bi-x-lg"></i>
+                      <button
+                        type="button"
+                        class="btn btn-tool"
+                        data-lte-toggle="card-remove"
+                        data-astro-cid-5behfzqs
+                      >
+                        <i class="bi bi-x-lg" data-astro-cid-5behfzqs></i>
                       </button>
                     </div>
                   </div>
                   <!-- /.card-header -->
-                  <div class="card-body">
+                  <div class="card-body" data-astro-cid-5behfzqs>
                     <!--begin::Row-->
-                    <div class="row">
-                      <div class="col-md-8">
-                        <p class="text-center">
-                          <strong>Sales: 1 Jan, 2023 - 30 Jul, 2023</strong>
+                    <div class="row" data-astro-cid-5behfzqs>
+                      <div class="col-md-8" data-astro-cid-5behfzqs>
+                        <p class="text-center" data-astro-cid-5behfzqs>
+                          <strong data-astro-cid-5behfzqs>Sales: 1 Jan, 2023 - 30 Jul, 2023</strong>
                         </p>
 
-                        <div id="sales-chart"></div>
+                        <div id="sales-chart" data-astro-cid-5behfzqs></div>
                       </div>
                       <!-- /.col -->
-                      <div class="col-md-4">
-                        <p class="text-center">
-                          <strong>Goal Completion</strong>
+                      <div class="col-md-4" data-astro-cid-5behfzqs>
+                        <p class="text-center" data-astro-cid-5behfzqs>
+                          <strong data-astro-cid-5behfzqs>Goal Completion</strong>
                         </p>
 
-                        <div class="progress-group">
+                        <div class="progress-group" data-astro-cid-5behfzqs>
                           Add Products to Cart
-                          <span class="float-end"><b>160</b>/200</span>
-                          <div class="progress progress-sm">
-                            <div class="progress-bar text-bg-primary" style="width: 80%"></div>
+                          <span class="float-end" data-astro-cid-5behfzqs
+                            ><b data-astro-cid-5behfzqs>160</b>/200</span
+                          >
+                          <div class="progress progress-sm" data-astro-cid-5behfzqs>
+                            <div
+                              class="progress-bar text-bg-primary"
+                              style="width: 80%"
+                              data-astro-cid-5behfzqs
+                            ></div>
                           </div>
                         </div>
                         <!-- /.progress-group -->
 
-                        <div class="progress-group">
+                        <div class="progress-group" data-astro-cid-5behfzqs>
                           Complete Purchase
-                          <span class="float-end"><b>310</b>/400</span>
-                          <div class="progress progress-sm">
-                            <div class="progress-bar text-bg-danger" style="width: 75%"></div>
+                          <span class="float-end" data-astro-cid-5behfzqs
+                            ><b data-astro-cid-5behfzqs>310</b>/400</span
+                          >
+                          <div class="progress progress-sm" data-astro-cid-5behfzqs>
+                            <div
+                              class="progress-bar text-bg-danger"
+                              style="width: 75%"
+                              data-astro-cid-5behfzqs
+                            ></div>
                           </div>
                         </div>
 
                         <!-- /.progress-group -->
-                        <div class="progress-group">
-                          <span class="progress-text">Visit Premium Page</span>
-                          <span class="float-end"><b>480</b>/800</span>
-                          <div class="progress progress-sm">
-                            <div class="progress-bar text-bg-success" style="width: 60%"></div>
+                        <div class="progress-group" data-astro-cid-5behfzqs>
+                          <span class="progress-text" data-astro-cid-5behfzqs
+                            >Visit Premium Page</span
+                          >
+                          <span class="float-end" data-astro-cid-5behfzqs
+                            ><b data-astro-cid-5behfzqs>480</b>/800</span
+                          >
+                          <div class="progress progress-sm" data-astro-cid-5behfzqs>
+                            <div
+                              class="progress-bar text-bg-success"
+                              style="width: 60%"
+                              data-astro-cid-5behfzqs
+                            ></div>
                           </div>
                         </div>
 
                         <!-- /.progress-group -->
-                        <div class="progress-group">
+                        <div class="progress-group" data-astro-cid-5behfzqs>
                           Send Inquiries
-                          <span class="float-end"><b>250</b>/500</span>
-                          <div class="progress progress-sm">
-                            <div class="progress-bar text-bg-warning" style="width: 50%"></div>
+                          <span class="float-end" data-astro-cid-5behfzqs
+                            ><b data-astro-cid-5behfzqs>250</b>/500</span
+                          >
+                          <div class="progress progress-sm" data-astro-cid-5behfzqs>
+                            <div
+                              class="progress-bar text-bg-warning"
+                              style="width: 50%"
+                              data-astro-cid-5behfzqs
+                            ></div>
                           </div>
                         </div>
                         <!-- /.progress-group -->
@@ -949,45 +1173,49 @@
                     <!--end::Row-->
                   </div>
                   <!-- ./card-body -->
-                  <div class="card-footer">
+                  <div class="card-footer" data-astro-cid-5behfzqs>
                     <!--begin::Row-->
-                    <div class="row">
-                      <div class="col-md-3 col-6">
-                        <div class="text-center border-end">
-                          <span class="text-success">
-                            <i class="bi bi-caret-up-fill"></i> 17%
+                    <div class="row" data-astro-cid-5behfzqs>
+                      <div class="col-md-3 col-6" data-astro-cid-5behfzqs>
+                        <div class="text-center border-end" data-astro-cid-5behfzqs>
+                          <span class="text-success" data-astro-cid-5behfzqs>
+                            <i class="bi bi-caret-up-fill" data-astro-cid-5behfzqs></i> 17%
                           </span>
-                          <h5 class="fw-bold mb-0">$35,210.43</h5>
-                          <span class="text-uppercase">TOTAL REVENUE</span>
+                          <h5 class="fw-bold mb-0" data-astro-cid-5behfzqs>$35,210.43</h5>
+                          <span class="text-uppercase" data-astro-cid-5behfzqs>TOTAL REVENUE</span>
                         </div>
                       </div>
 
                       <!-- /.col -->
-                      <div class="col-md-3 col-6">
-                        <div class="text-center border-end">
-                          <span class="text-info"> <i class="bi bi-caret-left-fill"></i> 0% </span>
-                          <h5 class="fw-bold mb-0">$10,390.90</h5>
-                          <span class="text-uppercase">TOTAL COST</span>
+                      <div class="col-md-3 col-6" data-astro-cid-5behfzqs>
+                        <div class="text-center border-end" data-astro-cid-5behfzqs>
+                          <span class="text-info" data-astro-cid-5behfzqs>
+                            <i class="bi bi-caret-left-fill" data-astro-cid-5behfzqs></i> 0%
+                          </span>
+                          <h5 class="fw-bold mb-0" data-astro-cid-5behfzqs>$10,390.90</h5>
+                          <span class="text-uppercase" data-astro-cid-5behfzqs>TOTAL COST</span>
                         </div>
                       </div>
                       <!-- /.col -->
-                      <div class="col-md-3 col-6">
-                        <div class="text-center border-end">
-                          <span class="text-success">
-                            <i class="bi bi-caret-up-fill"></i> 20%
+                      <div class="col-md-3 col-6" data-astro-cid-5behfzqs>
+                        <div class="text-center border-end" data-astro-cid-5behfzqs>
+                          <span class="text-success" data-astro-cid-5behfzqs>
+                            <i class="bi bi-caret-up-fill" data-astro-cid-5behfzqs></i> 20%
                           </span>
-                          <h5 class="fw-bold mb-0">$24,813.53</h5>
-                          <span class="text-uppercase">TOTAL PROFIT</span>
+                          <h5 class="fw-bold mb-0" data-astro-cid-5behfzqs>$24,813.53</h5>
+                          <span class="text-uppercase" data-astro-cid-5behfzqs>TOTAL PROFIT</span>
                         </div>
                       </div>
                       <!-- /.col -->
-                      <div class="col-md-3 col-6">
-                        <div class="text-center">
-                          <span class="text-danger">
-                            <i class="bi bi-caret-down-fill"></i> 18%
+                      <div class="col-md-3 col-6" data-astro-cid-5behfzqs>
+                        <div class="text-center" data-astro-cid-5behfzqs>
+                          <span class="text-danger" data-astro-cid-5behfzqs>
+                            <i class="bi bi-caret-down-fill" data-astro-cid-5behfzqs></i> 18%
                           </span>
-                          <h5 class="fw-bold mb-0">1200</h5>
-                          <span class="text-uppercase">GOAL COMPLETIONS</span>
+                          <h5 class="fw-bold mb-0" data-astro-cid-5behfzqs>1200</h5>
+                          <span class="text-uppercase" data-astro-cid-5behfzqs
+                            >GOAL COMPLETIONS</span
+                          >
                         </div>
                       </div>
                     </div>
@@ -1002,58 +1230,84 @@
             <!--end::Row-->
 
             <!--begin::Row-->
-            <div class="row">
+            <div class="row" data-astro-cid-5behfzqs>
               <!-- Start col -->
-              <div class="col-md-8">
+              <div class="col-md-8" data-astro-cid-5behfzqs>
                 <!--begin::Row-->
-                <div class="row g-4 mb-4">
-                  <div class="col-md-6">
+                <div class="row g-4 mb-4" data-astro-cid-5behfzqs>
+                  <div class="col-md-6" data-astro-cid-5behfzqs>
                     <!-- DIRECT CHAT -->
-                    <div class="card direct-chat direct-chat-warning">
-                      <div class="card-header">
-                        <h3 class="card-title">Direct Chat</h3>
+                    <div class="card direct-chat direct-chat-warning" data-astro-cid-5behfzqs>
+                      <div class="card-header" data-astro-cid-5behfzqs>
+                        <h3 class="card-title" data-astro-cid-5behfzqs>Direct Chat</h3>
 
-                        <div class="card-tools">
-                          <span title="3 New Messages" class="badge text-bg-warning"> 3 </span>
+                        <div class="card-tools" data-astro-cid-5behfzqs>
+                          <span
+                            title="3 New Messages"
+                            class="badge text-bg-warning"
+                            data-astro-cid-5behfzqs
+                          >
+                            3
+                          </span>
                           <button
                             type="button"
                             class="btn btn-tool"
                             data-lte-toggle="card-collapse"
+                            data-astro-cid-5behfzqs
                           >
-                            <i data-lte-icon="expand" class="bi bi-plus-lg"></i>
-                            <i data-lte-icon="collapse" class="bi bi-dash-lg"></i>
+                            <i
+                              data-lte-icon="expand"
+                              class="bi bi-plus-lg"
+                              data-astro-cid-5behfzqs
+                            ></i>
+                            <i
+                              data-lte-icon="collapse"
+                              class="bi bi-dash-lg"
+                              data-astro-cid-5behfzqs
+                            ></i>
                           </button>
                           <button
                             type="button"
                             class="btn btn-tool"
                             title="Contacts"
                             data-lte-toggle="chat-pane"
+                            data-astro-cid-5behfzqs
                           >
-                            <i class="bi bi-chat-text-fill"></i>
+                            <i class="bi bi-chat-text-fill" data-astro-cid-5behfzqs></i>
                           </button>
-                          <button type="button" class="btn btn-tool" data-lte-toggle="card-remove">
-                            <i class="bi bi-x-lg"></i>
+                          <button
+                            type="button"
+                            class="btn btn-tool"
+                            data-lte-toggle="card-remove"
+                            data-astro-cid-5behfzqs
+                          >
+                            <i class="bi bi-x-lg" data-astro-cid-5behfzqs></i>
                           </button>
                         </div>
                       </div>
                       <!-- /.card-header -->
-                      <div class="card-body">
+                      <div class="card-body" data-astro-cid-5behfzqs>
                         <!-- Conversations are loaded here -->
-                        <div class="direct-chat-messages">
+                        <div class="direct-chat-messages" data-astro-cid-5behfzqs>
                           <!-- Message. Default to the start -->
-                          <div class="direct-chat-msg">
-                            <div class="direct-chat-infos clearfix">
-                              <span class="direct-chat-name float-start"> Alexander Pierce </span>
-                              <span class="direct-chat-timestamp float-end"> 23 Jan 2:00 pm </span>
+                          <div class="direct-chat-msg" data-astro-cid-5behfzqs>
+                            <div class="direct-chat-infos clearfix" data-astro-cid-5behfzqs>
+                              <span class="direct-chat-name float-start" data-astro-cid-5behfzqs>
+                                Alexander Pierce
+                              </span>
+                              <span class="direct-chat-timestamp float-end" data-astro-cid-5behfzqs>
+                                23 Jan 2:00 pm
+                              </span>
                             </div>
                             <!-- /.direct-chat-infos -->
                             <img
                               class="direct-chat-img"
                               src="./assets/img/user1-128x128.jpg"
                               alt="message user image"
+                              data-astro-cid-5behfzqs
                             />
                             <!-- /.direct-chat-img -->
-                            <div class="direct-chat-text">
+                            <div class="direct-chat-text" data-astro-cid-5behfzqs>
                               Is this template really for free? That's unbelievable!
                             </div>
                             <!-- /.direct-chat-text -->
@@ -1061,10 +1315,15 @@
                           <!-- /.direct-chat-msg -->
 
                           <!-- Message to the end -->
-                          <div class="direct-chat-msg end">
-                            <div class="direct-chat-infos clearfix">
-                              <span class="direct-chat-name float-end"> Sarah Bullock </span>
-                              <span class="direct-chat-timestamp float-start">
+                          <div class="direct-chat-msg end" data-astro-cid-5behfzqs>
+                            <div class="direct-chat-infos clearfix" data-astro-cid-5behfzqs>
+                              <span class="direct-chat-name float-end" data-astro-cid-5behfzqs>
+                                Sarah Bullock
+                              </span>
+                              <span
+                                class="direct-chat-timestamp float-start"
+                                data-astro-cid-5behfzqs
+                              >
                                 23 Jan 2:05 pm
                               </span>
                             </div>
@@ -1073,27 +1332,35 @@
                               class="direct-chat-img"
                               src="./assets/img/user3-128x128.jpg"
                               alt="message user image"
+                              data-astro-cid-5behfzqs
                             />
                             <!-- /.direct-chat-img -->
-                            <div class="direct-chat-text">You better believe it!</div>
+                            <div class="direct-chat-text" data-astro-cid-5behfzqs>
+                              You better believe it!
+                            </div>
                             <!-- /.direct-chat-text -->
                           </div>
                           <!-- /.direct-chat-msg -->
 
                           <!-- Message. Default to the start -->
-                          <div class="direct-chat-msg">
-                            <div class="direct-chat-infos clearfix">
-                              <span class="direct-chat-name float-start"> Alexander Pierce </span>
-                              <span class="direct-chat-timestamp float-end"> 23 Jan 5:37 pm </span>
+                          <div class="direct-chat-msg" data-astro-cid-5behfzqs>
+                            <div class="direct-chat-infos clearfix" data-astro-cid-5behfzqs>
+                              <span class="direct-chat-name float-start" data-astro-cid-5behfzqs>
+                                Alexander Pierce
+                              </span>
+                              <span class="direct-chat-timestamp float-end" data-astro-cid-5behfzqs>
+                                23 Jan 5:37 pm
+                              </span>
                             </div>
                             <!-- /.direct-chat-infos -->
                             <img
                               class="direct-chat-img"
                               src="./assets/img/user1-128x128.jpg"
                               alt="message user image"
+                              data-astro-cid-5behfzqs
                             />
                             <!-- /.direct-chat-img -->
-                            <div class="direct-chat-text">
+                            <div class="direct-chat-text" data-astro-cid-5behfzqs>
                               Working with AdminLTE on a great new app! Wanna join?
                             </div>
                             <!-- /.direct-chat-text -->
@@ -1101,10 +1368,15 @@
                           <!-- /.direct-chat-msg -->
 
                           <!-- Message to the end -->
-                          <div class="direct-chat-msg end">
-                            <div class="direct-chat-infos clearfix">
-                              <span class="direct-chat-name float-end"> Sarah Bullock </span>
-                              <span class="direct-chat-timestamp float-start">
+                          <div class="direct-chat-msg end" data-astro-cid-5behfzqs>
+                            <div class="direct-chat-infos clearfix" data-astro-cid-5behfzqs>
+                              <span class="direct-chat-name float-end" data-astro-cid-5behfzqs>
+                                Sarah Bullock
+                              </span>
+                              <span
+                                class="direct-chat-timestamp float-start"
+                                data-astro-cid-5behfzqs
+                              >
                                 23 Jan 6:10 pm
                               </span>
                             </div>
@@ -1113,9 +1385,12 @@
                               class="direct-chat-img"
                               src="./assets/img/user3-128x128.jpg"
                               alt="message user image"
+                              data-astro-cid-5behfzqs
                             />
                             <!-- /.direct-chat-img -->
-                            <div class="direct-chat-text">I would love to.</div>
+                            <div class="direct-chat-text" data-astro-cid-5behfzqs>
+                              I would love to.
+                            </div>
                             <!-- /.direct-chat-text -->
                           </div>
                           <!-- /.direct-chat-msg -->
@@ -1123,22 +1398,28 @@
                         <!-- /.direct-chat-messages-->
 
                         <!-- Contacts are loaded here -->
-                        <div class="direct-chat-contacts">
-                          <ul class="contacts-list">
-                            <li>
-                              <a href="#">
+                        <div class="direct-chat-contacts" data-astro-cid-5behfzqs>
+                          <ul class="contacts-list" data-astro-cid-5behfzqs>
+                            <li data-astro-cid-5behfzqs>
+                              <a href="#" data-astro-cid-5behfzqs>
                                 <img
                                   class="contacts-list-img"
                                   src="./assets/img/user1-128x128.jpg"
                                   alt="User Avatar"
+                                  data-astro-cid-5behfzqs
                                 />
 
-                                <div class="contacts-list-info">
-                                  <span class="contacts-list-name">
+                                <div class="contacts-list-info" data-astro-cid-5behfzqs>
+                                  <span class="contacts-list-name" data-astro-cid-5behfzqs>
                                     Count Dracula
-                                    <small class="contacts-list-date float-end"> 2/28/2023 </small>
+                                    <small
+                                      class="contacts-list-date float-end"
+                                      data-astro-cid-5behfzqs
+                                    >
+                                      2/28/2023
+                                    </small>
                                   </span>
-                                  <span class="contacts-list-msg">
+                                  <span class="contacts-list-msg" data-astro-cid-5behfzqs>
                                     How have you been? I was...
                                   </span>
                                 </div>
@@ -1146,96 +1427,136 @@
                               </a>
                             </li>
                             <!-- End Contact Item -->
-                            <li>
-                              <a href="#">
+                            <li data-astro-cid-5behfzqs>
+                              <a href="#" data-astro-cid-5behfzqs>
                                 <img
                                   class="contacts-list-img"
                                   src="./assets/img/user7-128x128.jpg"
                                   alt="User Avatar"
+                                  data-astro-cid-5behfzqs
                                 />
 
-                                <div class="contacts-list-info">
-                                  <span class="contacts-list-name">
+                                <div class="contacts-list-info" data-astro-cid-5behfzqs>
+                                  <span class="contacts-list-name" data-astro-cid-5behfzqs>
                                     Sarah Doe
-                                    <small class="contacts-list-date float-end"> 2/23/2023 </small>
+                                    <small
+                                      class="contacts-list-date float-end"
+                                      data-astro-cid-5behfzqs
+                                    >
+                                      2/23/2023
+                                    </small>
                                   </span>
-                                  <span class="contacts-list-msg"> I will be waiting for... </span>
+                                  <span class="contacts-list-msg" data-astro-cid-5behfzqs>
+                                    I will be waiting for...
+                                  </span>
                                 </div>
                                 <!-- /.contacts-list-info -->
                               </a>
                             </li>
                             <!-- End Contact Item -->
-                            <li>
-                              <a href="#">
+                            <li data-astro-cid-5behfzqs>
+                              <a href="#" data-astro-cid-5behfzqs>
                                 <img
                                   class="contacts-list-img"
                                   src="./assets/img/user3-128x128.jpg"
                                   alt="User Avatar"
+                                  data-astro-cid-5behfzqs
                                 />
 
-                                <div class="contacts-list-info">
-                                  <span class="contacts-list-name">
+                                <div class="contacts-list-info" data-astro-cid-5behfzqs>
+                                  <span class="contacts-list-name" data-astro-cid-5behfzqs>
                                     Nadia Jolie
-                                    <small class="contacts-list-date float-end"> 2/20/2023 </small>
+                                    <small
+                                      class="contacts-list-date float-end"
+                                      data-astro-cid-5behfzqs
+                                    >
+                                      2/20/2023
+                                    </small>
                                   </span>
-                                  <span class="contacts-list-msg"> I'll call you back at... </span>
+                                  <span class="contacts-list-msg" data-astro-cid-5behfzqs>
+                                    I'll call you back at...
+                                  </span>
                                 </div>
                                 <!-- /.contacts-list-info -->
                               </a>
                             </li>
                             <!-- End Contact Item -->
-                            <li>
-                              <a href="#">
+                            <li data-astro-cid-5behfzqs>
+                              <a href="#" data-astro-cid-5behfzqs>
                                 <img
                                   class="contacts-list-img"
                                   src="./assets/img/user5-128x128.jpg"
                                   alt="User Avatar"
+                                  data-astro-cid-5behfzqs
                                 />
 
-                                <div class="contacts-list-info">
-                                  <span class="contacts-list-name">
+                                <div class="contacts-list-info" data-astro-cid-5behfzqs>
+                                  <span class="contacts-list-name" data-astro-cid-5behfzqs>
                                     Nora S. Vans
-                                    <small class="contacts-list-date float-end"> 2/10/2023 </small>
+                                    <small
+                                      class="contacts-list-date float-end"
+                                      data-astro-cid-5behfzqs
+                                    >
+                                      2/10/2023
+                                    </small>
                                   </span>
-                                  <span class="contacts-list-msg"> Where is your new... </span>
+                                  <span class="contacts-list-msg" data-astro-cid-5behfzqs>
+                                    Where is your new...
+                                  </span>
                                 </div>
                                 <!-- /.contacts-list-info -->
                               </a>
                             </li>
                             <!-- End Contact Item -->
-                            <li>
-                              <a href="#">
+                            <li data-astro-cid-5behfzqs>
+                              <a href="#" data-astro-cid-5behfzqs>
                                 <img
                                   class="contacts-list-img"
                                   src="./assets/img/user6-128x128.jpg"
                                   alt="User Avatar"
+                                  data-astro-cid-5behfzqs
                                 />
 
-                                <div class="contacts-list-info">
-                                  <span class="contacts-list-name">
+                                <div class="contacts-list-info" data-astro-cid-5behfzqs>
+                                  <span class="contacts-list-name" data-astro-cid-5behfzqs>
                                     John K.
-                                    <small class="contacts-list-date float-end"> 1/27/2023 </small>
+                                    <small
+                                      class="contacts-list-date float-end"
+                                      data-astro-cid-5behfzqs
+                                    >
+                                      1/27/2023
+                                    </small>
                                   </span>
-                                  <span class="contacts-list-msg"> Can I take a look at... </span>
+                                  <span class="contacts-list-msg" data-astro-cid-5behfzqs>
+                                    Can I take a look at...
+                                  </span>
                                 </div>
                                 <!-- /.contacts-list-info -->
                               </a>
                             </li>
                             <!-- End Contact Item -->
-                            <li>
-                              <a href="#">
+                            <li data-astro-cid-5behfzqs>
+                              <a href="#" data-astro-cid-5behfzqs>
                                 <img
                                   class="contacts-list-img"
                                   src="./assets/img/user8-128x128.jpg"
                                   alt="User Avatar"
+                                  data-astro-cid-5behfzqs
                                 />
 
-                                <div class="contacts-list-info">
-                                  <span class="contacts-list-name">
+                                <div class="contacts-list-info" data-astro-cid-5behfzqs>
+                                  <span class="contacts-list-name" data-astro-cid-5behfzqs>
                                     Kenneth M.
-                                    <small class="contacts-list-date float-end"> 1/4/2023 </small>
+                                    <small
+                                      class="contacts-list-date float-end"
+                                      data-astro-cid-5behfzqs
+                                    >
+                                      1/4/2023
+                                    </small>
                                   </span>
-                                  <span class="contacts-list-msg"> Never mind I found... </span>
+                                  <span class="contacts-list-msg" data-astro-cid-5behfzqs>
+                                    Never mind I found...
+                                  </span>
                                 </div>
                                 <!-- /.contacts-list-info -->
                               </a>
@@ -1247,17 +1568,20 @@
                         <!-- /.direct-chat-pane -->
                       </div>
                       <!-- /.card-body -->
-                      <div class="card-footer">
-                        <form action="#" method="post">
-                          <div class="input-group">
+                      <div class="card-footer" data-astro-cid-5behfzqs>
+                        <form action="#" method="post" data-astro-cid-5behfzqs>
+                          <div class="input-group" data-astro-cid-5behfzqs>
                             <input
                               type="text"
                               name="message"
                               placeholder="Type Message ..."
                               class="form-control"
+                              data-astro-cid-5behfzqs
                             />
-                            <span class="input-group-append">
-                              <button type="button" class="btn btn-warning">Send</button>
+                            <span class="input-group-append" data-astro-cid-5behfzqs>
+                              <button type="button" class="btn btn-warning" data-astro-cid-5behfzqs>
+                                Send
+                              </button>
                             </span>
                           </div>
                         </form>
@@ -1268,150 +1592,183 @@
                   </div>
                   <!-- /.col -->
 
-                  <div class="col-md-6">
+                  <div class="col-md-6" data-astro-cid-5behfzqs>
                     <!-- USERS LIST -->
-                    <div class="card">
-                      <div class="card-header">
-                        <h3 class="card-title">Latest Members</h3>
+                    <div class="card" data-astro-cid-5behfzqs>
+                      <div class="card-header" data-astro-cid-5behfzqs>
+                        <h3 class="card-title" data-astro-cid-5behfzqs>Latest Members</h3>
 
-                        <div class="card-tools">
-                          <span class="badge text-bg-danger"> 8 New Members </span>
+                        <div class="card-tools" data-astro-cid-5behfzqs>
+                          <span class="badge text-bg-danger" data-astro-cid-5behfzqs>
+                            8 New Members
+                          </span>
                           <button
                             type="button"
                             class="btn btn-tool"
                             data-lte-toggle="card-collapse"
+                            data-astro-cid-5behfzqs
                           >
-                            <i data-lte-icon="expand" class="bi bi-plus-lg"></i>
-                            <i data-lte-icon="collapse" class="bi bi-dash-lg"></i>
+                            <i
+                              data-lte-icon="expand"
+                              class="bi bi-plus-lg"
+                              data-astro-cid-5behfzqs
+                            ></i>
+                            <i
+                              data-lte-icon="collapse"
+                              class="bi bi-dash-lg"
+                              data-astro-cid-5behfzqs
+                            ></i>
                           </button>
-                          <button type="button" class="btn btn-tool" data-lte-toggle="card-remove">
-                            <i class="bi bi-x-lg"></i>
+                          <button
+                            type="button"
+                            class="btn btn-tool"
+                            data-lte-toggle="card-remove"
+                            data-astro-cid-5behfzqs
+                          >
+                            <i class="bi bi-x-lg" data-astro-cid-5behfzqs></i>
                           </button>
                         </div>
                       </div>
                       <!-- /.card-header -->
-                      <div class="card-body p-0">
-                        <div class="row text-center m-1">
-                          <div class="col-3 p-2">
+                      <div class="card-body p-0" data-astro-cid-5behfzqs>
+                        <div class="row text-center m-1" data-astro-cid-5behfzqs>
+                          <div class="col-3 p-2" data-astro-cid-5behfzqs>
                             <img
                               class="img-fluid rounded-circle"
                               src="./assets/img/user1-128x128.jpg"
                               alt="User Image"
+                              data-astro-cid-5behfzqs
                             />
                             <a
                               class="btn fw-bold fs-7 text-secondary text-truncate w-100 p-0"
                               href="#"
+                              data-astro-cid-5behfzqs
                             >
                               Alexander Pierce
                             </a>
-                            <div class="fs-8">Today</div>
+                            <div class="fs-8" data-astro-cid-5behfzqs>Today</div>
                           </div>
-                          <div class="col-3 p-2">
+                          <div class="col-3 p-2" data-astro-cid-5behfzqs>
                             <img
                               class="img-fluid rounded-circle"
                               src="./assets/img/user1-128x128.jpg"
                               alt="User Image"
+                              data-astro-cid-5behfzqs
                             />
                             <a
                               class="btn fw-bold fs-7 text-secondary text-truncate w-100 p-0"
                               href="#"
+                              data-astro-cid-5behfzqs
                             >
                               Norman
                             </a>
-                            <div class="fs-8">Yesterday</div>
+                            <div class="fs-8" data-astro-cid-5behfzqs>Yesterday</div>
                           </div>
-                          <div class="col-3 p-2">
+                          <div class="col-3 p-2" data-astro-cid-5behfzqs>
                             <img
                               class="img-fluid rounded-circle"
                               src="./assets/img/user7-128x128.jpg"
                               alt="User Image"
+                              data-astro-cid-5behfzqs
                             />
                             <a
                               class="btn fw-bold fs-7 text-secondary text-truncate w-100 p-0"
                               href="#"
+                              data-astro-cid-5behfzqs
                             >
                               Jane
                             </a>
-                            <div class="fs-8">12 Jan</div>
+                            <div class="fs-8" data-astro-cid-5behfzqs>12 Jan</div>
                           </div>
-                          <div class="col-3 p-2">
+                          <div class="col-3 p-2" data-astro-cid-5behfzqs>
                             <img
                               class="img-fluid rounded-circle"
                               src="./assets/img/user6-128x128.jpg"
                               alt="User Image"
+                              data-astro-cid-5behfzqs
                             />
                             <a
                               class="btn fw-bold fs-7 text-secondary text-truncate w-100 p-0"
                               href="#"
+                              data-astro-cid-5behfzqs
                             >
                               John
                             </a>
-                            <div class="fs-8">12 Jan</div>
+                            <div class="fs-8" data-astro-cid-5behfzqs>12 Jan</div>
                           </div>
-                          <div class="col-3 p-2">
+                          <div class="col-3 p-2" data-astro-cid-5behfzqs>
                             <img
                               class="img-fluid rounded-circle"
                               src="./assets/img/user2-160x160.jpg"
                               alt="User Image"
+                              data-astro-cid-5behfzqs
                             />
                             <a
                               class="btn fw-bold fs-7 text-secondary text-truncate w-100 p-0"
                               href="#"
+                              data-astro-cid-5behfzqs
                             >
                               Alexander
                             </a>
-                            <div class="fs-8">13 Jan</div>
+                            <div class="fs-8" data-astro-cid-5behfzqs>13 Jan</div>
                           </div>
-                          <div class="col-3 p-2">
+                          <div class="col-3 p-2" data-astro-cid-5behfzqs>
                             <img
                               class="img-fluid rounded-circle"
                               src="./assets/img/user5-128x128.jpg"
                               alt="User Image"
+                              data-astro-cid-5behfzqs
                             />
                             <a
                               class="btn fw-bold fs-7 text-secondary text-truncate w-100 p-0"
                               href="#"
+                              data-astro-cid-5behfzqs
                             >
                               Sarah
                             </a>
-                            <div class="fs-8">14 Jan</div>
+                            <div class="fs-8" data-astro-cid-5behfzqs>14 Jan</div>
                           </div>
-                          <div class="col-3 p-2">
+                          <div class="col-3 p-2" data-astro-cid-5behfzqs>
                             <img
                               class="img-fluid rounded-circle"
                               src="./assets/img/user4-128x128.jpg"
                               alt="User Image"
+                              data-astro-cid-5behfzqs
                             />
                             <a
                               class="btn fw-bold fs-7 text-secondary text-truncate w-100 p-0"
                               href="#"
+                              data-astro-cid-5behfzqs
                             >
                               Nora
                             </a>
-                            <div class="fs-8">15 Jan</div>
+                            <div class="fs-8" data-astro-cid-5behfzqs>15 Jan</div>
                           </div>
-                          <div class="col-3 p-2">
+                          <div class="col-3 p-2" data-astro-cid-5behfzqs>
                             <img
                               class="img-fluid rounded-circle"
                               src="./assets/img/user3-128x128.jpg"
                               alt="User Image"
+                              data-astro-cid-5behfzqs
                             />
                             <a
                               class="btn fw-bold fs-7 text-secondary text-truncate w-100 p-0"
                               href="#"
+                              data-astro-cid-5behfzqs
                             >
                               Nadia
                             </a>
-                            <div class="fs-8">15 Jan</div>
+                            <div class="fs-8" data-astro-cid-5behfzqs>15 Jan</div>
                           </div>
                         </div>
                         <!-- /.users-list -->
                       </div>
                       <!-- /.card-body -->
-                      <div class="card-footer text-center">
+                      <div class="card-footer text-center" data-astro-cid-5behfzqs>
                         <a
                           href="javascript:"
                           class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"
+                          data-astro-cid-5behfzqs
                           >View All Users</a
                         >
                       </div>
@@ -1424,143 +1781,178 @@
                 <!--end::Row-->
 
                 <!--begin::Latest Order Widget-->
-                <div class="card">
-                  <div class="card-header">
-                    <h3 class="card-title">Latest Orders</h3>
+                <div class="card" data-astro-cid-5behfzqs>
+                  <div class="card-header" data-astro-cid-5behfzqs>
+                    <h3 class="card-title" data-astro-cid-5behfzqs>Latest Orders</h3>
 
-                    <div class="card-tools">
-                      <button type="button" class="btn btn-tool" data-lte-toggle="card-collapse">
-                        <i data-lte-icon="expand" class="bi bi-plus-lg"></i>
-                        <i data-lte-icon="collapse" class="bi bi-dash-lg"></i>
+                    <div class="card-tools" data-astro-cid-5behfzqs>
+                      <button
+                        type="button"
+                        class="btn btn-tool"
+                        data-lte-toggle="card-collapse"
+                        data-astro-cid-5behfzqs
+                      >
+                        <i data-lte-icon="expand" class="bi bi-plus-lg" data-astro-cid-5behfzqs></i>
+                        <i
+                          data-lte-icon="collapse"
+                          class="bi bi-dash-lg"
+                          data-astro-cid-5behfzqs
+                        ></i>
                       </button>
-                      <button type="button" class="btn btn-tool" data-lte-toggle="card-remove">
-                        <i class="bi bi-x-lg"></i>
+                      <button
+                        type="button"
+                        class="btn btn-tool"
+                        data-lte-toggle="card-remove"
+                        data-astro-cid-5behfzqs
+                      >
+                        <i class="bi bi-x-lg" data-astro-cid-5behfzqs></i>
                       </button>
                     </div>
                   </div>
                   <!-- /.card-header -->
-                  <div class="card-body p-0">
-                    <div class="table-responsive">
-                      <table class="table m-0">
-                        <thead>
-                          <tr>
-                            <th>Order ID</th>
-                            <th>Item</th>
-                            <th>Status</th>
-                            <th>Popularity</th>
+                  <div class="card-body p-0" data-astro-cid-5behfzqs>
+                    <div class="table-responsive" data-astro-cid-5behfzqs>
+                      <table class="table m-0" data-astro-cid-5behfzqs>
+                        <thead data-astro-cid-5behfzqs>
+                          <tr data-astro-cid-5behfzqs>
+                            <th data-astro-cid-5behfzqs>Order ID</th>
+                            <th data-astro-cid-5behfzqs>Item</th>
+                            <th data-astro-cid-5behfzqs>Status</th>
+                            <th data-astro-cid-5behfzqs>Popularity</th>
                           </tr>
                         </thead>
-                        <tbody>
-                          <tr>
-                            <td>
+                        <tbody data-astro-cid-5behfzqs>
+                          <tr data-astro-cid-5behfzqs>
+                            <td data-astro-cid-5behfzqs>
                               <a
                                 href="pages/examples/invoice.html"
                                 class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"
+                                data-astro-cid-5behfzqs
                                 >OR9842</a
                               >
                             </td>
-                            <td>Call of Duty IV</td>
-                            <td>
-                              <span class="badge text-bg-success"> Shipped </span>
+                            <td data-astro-cid-5behfzqs>Call of Duty IV</td>
+                            <td data-astro-cid-5behfzqs>
+                              <span class="badge text-bg-success" data-astro-cid-5behfzqs>
+                                Shipped
+                              </span>
                             </td>
-                            <td>
-                              <div id="table-sparkline-1"></div>
+                            <td data-astro-cid-5behfzqs>
+                              <div id="table-sparkline-1" data-astro-cid-5behfzqs></div>
                             </td>
                           </tr>
-                          <tr>
-                            <td>
+                          <tr data-astro-cid-5behfzqs>
+                            <td data-astro-cid-5behfzqs>
                               <a
                                 href="pages/examples/invoice.html"
                                 class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"
+                                data-astro-cid-5behfzqs
                                 >OR1848</a
                               >
                             </td>
-                            <td>Samsung Smart TV</td>
-                            <td>
-                              <span class="badge text-bg-warning">Pending</span>
+                            <td data-astro-cid-5behfzqs>Samsung Smart TV</td>
+                            <td data-astro-cid-5behfzqs>
+                              <span class="badge text-bg-warning" data-astro-cid-5behfzqs
+                                >Pending</span
+                              >
                             </td>
-                            <td>
-                              <div id="table-sparkline-2"></div>
+                            <td data-astro-cid-5behfzqs>
+                              <div id="table-sparkline-2" data-astro-cid-5behfzqs></div>
                             </td>
                           </tr>
-                          <tr>
-                            <td>
+                          <tr data-astro-cid-5behfzqs>
+                            <td data-astro-cid-5behfzqs>
                               <a
                                 href="pages/examples/invoice.html"
                                 class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"
+                                data-astro-cid-5behfzqs
                                 >OR7429</a
                               >
                             </td>
-                            <td>iPhone 6 Plus</td>
-                            <td>
-                              <span class="badge text-bg-danger"> Delivered </span>
+                            <td data-astro-cid-5behfzqs>iPhone 6 Plus</td>
+                            <td data-astro-cid-5behfzqs>
+                              <span class="badge text-bg-danger" data-astro-cid-5behfzqs>
+                                Delivered
+                              </span>
                             </td>
-                            <td>
-                              <div id="table-sparkline-3"></div>
+                            <td data-astro-cid-5behfzqs>
+                              <div id="table-sparkline-3" data-astro-cid-5behfzqs></div>
                             </td>
                           </tr>
-                          <tr>
-                            <td>
+                          <tr data-astro-cid-5behfzqs>
+                            <td data-astro-cid-5behfzqs>
                               <a
                                 href="pages/examples/invoice.html"
                                 class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"
+                                data-astro-cid-5behfzqs
                                 >OR7429</a
                               >
                             </td>
-                            <td>Samsung Smart TV</td>
-                            <td>
-                              <span class="badge text-bg-info">Processing</span>
+                            <td data-astro-cid-5behfzqs>Samsung Smart TV</td>
+                            <td data-astro-cid-5behfzqs>
+                              <span class="badge text-bg-info" data-astro-cid-5behfzqs
+                                >Processing</span
+                              >
                             </td>
-                            <td>
-                              <div id="table-sparkline-4"></div>
+                            <td data-astro-cid-5behfzqs>
+                              <div id="table-sparkline-4" data-astro-cid-5behfzqs></div>
                             </td>
                           </tr>
-                          <tr>
-                            <td>
+                          <tr data-astro-cid-5behfzqs>
+                            <td data-astro-cid-5behfzqs>
                               <a
                                 href="pages/examples/invoice.html"
                                 class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"
+                                data-astro-cid-5behfzqs
                                 >OR1848</a
                               >
                             </td>
-                            <td>Samsung Smart TV</td>
-                            <td>
-                              <span class="badge text-bg-warning">Pending</span>
+                            <td data-astro-cid-5behfzqs>Samsung Smart TV</td>
+                            <td data-astro-cid-5behfzqs>
+                              <span class="badge text-bg-warning" data-astro-cid-5behfzqs
+                                >Pending</span
+                              >
                             </td>
-                            <td>
-                              <div id="table-sparkline-5"></div>
+                            <td data-astro-cid-5behfzqs>
+                              <div id="table-sparkline-5" data-astro-cid-5behfzqs></div>
                             </td>
                           </tr>
-                          <tr>
-                            <td>
+                          <tr data-astro-cid-5behfzqs>
+                            <td data-astro-cid-5behfzqs>
                               <a
                                 href="pages/examples/invoice.html"
                                 class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"
+                                data-astro-cid-5behfzqs
                                 >OR7429</a
                               >
                             </td>
-                            <td>iPhone 6 Plus</td>
-                            <td>
-                              <span class="badge text-bg-danger"> Delivered </span>
+                            <td data-astro-cid-5behfzqs>iPhone 6 Plus</td>
+                            <td data-astro-cid-5behfzqs>
+                              <span class="badge text-bg-danger" data-astro-cid-5behfzqs>
+                                Delivered
+                              </span>
                             </td>
-                            <td>
-                              <div id="table-sparkline-6"></div>
+                            <td data-astro-cid-5behfzqs>
+                              <div id="table-sparkline-6" data-astro-cid-5behfzqs></div>
                             </td>
                           </tr>
-                          <tr>
-                            <td>
+                          <tr data-astro-cid-5behfzqs>
+                            <td data-astro-cid-5behfzqs>
                               <a
                                 href="pages/examples/invoice.html"
                                 class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"
+                                data-astro-cid-5behfzqs
                                 >OR9842</a
                               >
                             </td>
-                            <td>Call of Duty IV</td>
-                            <td>
-                              <span class="badge text-bg-success">Shipped</span>
+                            <td data-astro-cid-5behfzqs>Call of Duty IV</td>
+                            <td data-astro-cid-5behfzqs>
+                              <span class="badge text-bg-success" data-astro-cid-5behfzqs
+                                >Shipped</span
+                              >
                             </td>
-                            <td>
-                              <div id="table-sparkline-7"></div>
+                            <td data-astro-cid-5behfzqs>
+                              <div id="table-sparkline-7" data-astro-cid-5behfzqs></div>
                             </td>
                           </tr>
                         </tbody>
@@ -1569,11 +1961,19 @@
                     <!-- /.table-responsive -->
                   </div>
                   <!-- /.card-body -->
-                  <div class="card-footer clearfix">
-                    <a href="javascript:void(0)" class="btn btn-sm btn-primary float-start">
+                  <div class="card-footer clearfix" data-astro-cid-5behfzqs>
+                    <a
+                      href="javascript:void(0)"
+                      class="btn btn-sm btn-primary float-start"
+                      data-astro-cid-5behfzqs
+                    >
                       Place New Order
                     </a>
-                    <a href="javascript:void(0)" class="btn btn-sm btn-secondary float-end">
+                    <a
+                      href="javascript:void(0)"
+                      class="btn btn-sm btn-secondary float-end"
+                      data-astro-cid-5behfzqs
+                    >
                       View All Orders
                     </a>
                   </div>
@@ -1583,107 +1983,121 @@
               </div>
               <!-- /.col -->
 
-              <div class="col-md-4">
+              <div class="col-md-4" data-astro-cid-5behfzqs>
                 <!-- Info Boxes Style 2 -->
-                <div class="info-box mb-3 text-bg-warning">
-                  <span class="info-box-icon">
-                    <i class="bi bi-tag-fill"></i>
+                <div class="info-box mb-3 text-bg-warning" data-astro-cid-5behfzqs>
+                  <span class="info-box-icon" data-astro-cid-5behfzqs>
+                    <i class="bi bi-tag-fill" data-astro-cid-5behfzqs></i>
                   </span>
 
-                  <div class="info-box-content">
-                    <span class="info-box-text">Inventory</span>
-                    <span class="info-box-number">5,200</span>
+                  <div class="info-box-content" data-astro-cid-5behfzqs>
+                    <span class="info-box-text" data-astro-cid-5behfzqs>Inventory</span>
+                    <span class="info-box-number" data-astro-cid-5behfzqs>5,200</span>
                   </div>
                   <!-- /.info-box-content -->
                 </div>
                 <!-- /.info-box -->
-                <div class="info-box mb-3 text-bg-success">
-                  <span class="info-box-icon">
-                    <i class="bi bi-heart-fill"></i>
+                <div class="info-box mb-3 text-bg-success" data-astro-cid-5behfzqs>
+                  <span class="info-box-icon" data-astro-cid-5behfzqs>
+                    <i class="bi bi-heart-fill" data-astro-cid-5behfzqs></i>
                   </span>
 
-                  <div class="info-box-content">
-                    <span class="info-box-text">Mentions</span>
-                    <span class="info-box-number">92,050</span>
+                  <div class="info-box-content" data-astro-cid-5behfzqs>
+                    <span class="info-box-text" data-astro-cid-5behfzqs>Mentions</span>
+                    <span class="info-box-number" data-astro-cid-5behfzqs>92,050</span>
                   </div>
                   <!-- /.info-box-content -->
                 </div>
                 <!-- /.info-box -->
-                <div class="info-box mb-3 text-bg-danger">
-                  <span class="info-box-icon">
-                    <i class="bi bi-cloud-download"></i>
+                <div class="info-box mb-3 text-bg-danger" data-astro-cid-5behfzqs>
+                  <span class="info-box-icon" data-astro-cid-5behfzqs>
+                    <i class="bi bi-cloud-download" data-astro-cid-5behfzqs></i>
                   </span>
 
-                  <div class="info-box-content">
-                    <span class="info-box-text">Downloads</span>
-                    <span class="info-box-number">114,381</span>
+                  <div class="info-box-content" data-astro-cid-5behfzqs>
+                    <span class="info-box-text" data-astro-cid-5behfzqs>Downloads</span>
+                    <span class="info-box-number" data-astro-cid-5behfzqs>114,381</span>
                   </div>
                   <!-- /.info-box-content -->
                 </div>
                 <!-- /.info-box -->
-                <div class="info-box mb-3 text-bg-info">
-                  <span class="info-box-icon">
-                    <i class="bi bi-chat-fill"></i>
+                <div class="info-box mb-3 text-bg-info" data-astro-cid-5behfzqs>
+                  <span class="info-box-icon" data-astro-cid-5behfzqs>
+                    <i class="bi bi-chat-fill" data-astro-cid-5behfzqs></i>
                   </span>
 
-                  <div class="info-box-content">
-                    <span class="info-box-text">Direct Messages</span>
-                    <span class="info-box-number">163,921</span>
+                  <div class="info-box-content" data-astro-cid-5behfzqs>
+                    <span class="info-box-text" data-astro-cid-5behfzqs>Direct Messages</span>
+                    <span class="info-box-number" data-astro-cid-5behfzqs>163,921</span>
                   </div>
                   <!-- /.info-box-content -->
                 </div>
                 <!-- /.info-box -->
 
-                <div class="card mb-4">
-                  <div class="card-header">
-                    <h3 class="card-title">Browser Usage</h3>
+                <div class="card mb-4" data-astro-cid-5behfzqs>
+                  <div class="card-header" data-astro-cid-5behfzqs>
+                    <h3 class="card-title" data-astro-cid-5behfzqs>Browser Usage</h3>
 
-                    <div class="card-tools">
-                      <button type="button" class="btn btn-tool" data-lte-toggle="card-collapse">
-                        <i data-lte-icon="expand" class="bi bi-plus-lg"></i>
-                        <i data-lte-icon="collapse" class="bi bi-dash-lg"></i>
+                    <div class="card-tools" data-astro-cid-5behfzqs>
+                      <button
+                        type="button"
+                        class="btn btn-tool"
+                        data-lte-toggle="card-collapse"
+                        data-astro-cid-5behfzqs
+                      >
+                        <i data-lte-icon="expand" class="bi bi-plus-lg" data-astro-cid-5behfzqs></i>
+                        <i
+                          data-lte-icon="collapse"
+                          class="bi bi-dash-lg"
+                          data-astro-cid-5behfzqs
+                        ></i>
                       </button>
-                      <button type="button" class="btn btn-tool" data-lte-toggle="card-remove">
-                        <i class="bi bi-x-lg"></i>
+                      <button
+                        type="button"
+                        class="btn btn-tool"
+                        data-lte-toggle="card-remove"
+                        data-astro-cid-5behfzqs
+                      >
+                        <i class="bi bi-x-lg" data-astro-cid-5behfzqs></i>
                       </button>
                     </div>
                   </div>
                   <!-- /.card-header -->
-                  <div class="card-body">
+                  <div class="card-body" data-astro-cid-5behfzqs>
                     <!--begin::Row-->
-                    <div class="row">
-                      <div class="col-12">
-                        <div id="pie-chart"></div>
+                    <div class="row" data-astro-cid-5behfzqs>
+                      <div class="col-12" data-astro-cid-5behfzqs>
+                        <div id="pie-chart" data-astro-cid-5behfzqs></div>
                       </div>
                       <!-- /.col -->
                     </div>
                     <!--end::Row-->
                   </div>
                   <!-- /.card-body -->
-                  <div class="card-footer p-0">
-                    <ul class="nav nav-pills flex-column">
-                      <li class="nav-item">
-                        <a href="#" class="nav-link">
+                  <div class="card-footer p-0" data-astro-cid-5behfzqs>
+                    <ul class="nav nav-pills flex-column" data-astro-cid-5behfzqs>
+                      <li class="nav-item" data-astro-cid-5behfzqs>
+                        <a href="#" class="nav-link" data-astro-cid-5behfzqs>
                           United States of America
-                          <span class="float-end text-danger">
-                            <i class="bi bi-arrow-down fs-7"></i>
+                          <span class="float-end text-danger" data-astro-cid-5behfzqs>
+                            <i class="bi bi-arrow-down fs-7" data-astro-cid-5behfzqs></i>
                             12%
                           </span>
                         </a>
                       </li>
-                      <li class="nav-item">
-                        <a href="#" class="nav-link">
+                      <li class="nav-item" data-astro-cid-5behfzqs>
+                        <a href="#" class="nav-link" data-astro-cid-5behfzqs>
                           India
-                          <span class="float-end text-success">
-                            <i class="bi bi-arrow-up fs-7"></i> 4%
+                          <span class="float-end text-success" data-astro-cid-5behfzqs>
+                            <i class="bi bi-arrow-up fs-7" data-astro-cid-5behfzqs></i> 4%
                           </span>
                         </a>
                       </li>
-                      <li class="nav-item">
-                        <a href="#" class="nav-link">
+                      <li class="nav-item" data-astro-cid-5behfzqs>
+                        <a href="#" class="nav-link" data-astro-cid-5behfzqs>
                           China
-                          <span class="float-end text-info">
-                            <i class="bi bi-arrow-left fs-7"></i> 0%
+                          <span class="float-end text-info" data-astro-cid-5behfzqs>
+                            <i class="bi bi-arrow-left fs-7" data-astro-cid-5behfzqs></i> 0%
                           </span>
                         </a>
                       </li>
@@ -1694,100 +2108,132 @@
                 <!-- /.card -->
 
                 <!-- PRODUCT LIST -->
-                <div class="card">
-                  <div class="card-header">
-                    <h3 class="card-title">Recently Added Products</h3>
+                <div class="card" data-astro-cid-5behfzqs>
+                  <div class="card-header" data-astro-cid-5behfzqs>
+                    <h3 class="card-title" data-astro-cid-5behfzqs>Recently Added Products</h3>
 
-                    <div class="card-tools">
-                      <button type="button" class="btn btn-tool" data-lte-toggle="card-collapse">
-                        <i data-lte-icon="expand" class="bi bi-plus-lg"></i>
-                        <i data-lte-icon="collapse" class="bi bi-dash-lg"></i>
+                    <div class="card-tools" data-astro-cid-5behfzqs>
+                      <button
+                        type="button"
+                        class="btn btn-tool"
+                        data-lte-toggle="card-collapse"
+                        data-astro-cid-5behfzqs
+                      >
+                        <i data-lte-icon="expand" class="bi bi-plus-lg" data-astro-cid-5behfzqs></i>
+                        <i
+                          data-lte-icon="collapse"
+                          class="bi bi-dash-lg"
+                          data-astro-cid-5behfzqs
+                        ></i>
                       </button>
-                      <button type="button" class="btn btn-tool" data-lte-toggle="card-remove">
-                        <i class="bi bi-x-lg"></i>
+                      <button
+                        type="button"
+                        class="btn btn-tool"
+                        data-lte-toggle="card-remove"
+                        data-astro-cid-5behfzqs
+                      >
+                        <i class="bi bi-x-lg" data-astro-cid-5behfzqs></i>
                       </button>
                     </div>
                   </div>
                   <!-- /.card-header -->
-                  <div class="card-body p-0">
-                    <div class="px-2">
-                      <div class="d-flex border-top py-2 px-1">
-                        <div class="col-2">
+                  <div class="card-body p-0" data-astro-cid-5behfzqs>
+                    <div class="px-2" data-astro-cid-5behfzqs>
+                      <div class="d-flex border-top py-2 px-1" data-astro-cid-5behfzqs>
+                        <div class="col-2" data-astro-cid-5behfzqs>
                           <img
                             src="./assets/img/default-150x150.png"
                             alt="Product Image"
                             class="img-size-50"
+                            data-astro-cid-5behfzqs
                           />
                         </div>
-                        <div class="col-10">
-                          <a href="javascript:void(0)" class="fw-bold">
+                        <div class="col-10" data-astro-cid-5behfzqs>
+                          <a href="javascript:void(0)" class="fw-bold" data-astro-cid-5behfzqs>
                             Samsung TV
-                            <span class="badge text-bg-warning float-end"> $1800 </span>
+                            <span class="badge text-bg-warning float-end" data-astro-cid-5behfzqs>
+                              $1800
+                            </span>
                           </a>
-                          <div class="text-truncate">Samsung 32" 1080p 60Hz LED Smart HDTV.</div>
+                          <div class="text-truncate" data-astro-cid-5behfzqs>
+                            Samsung 32" 1080p 60Hz LED Smart HDTV.
+                          </div>
                         </div>
                       </div>
                       <!-- /.item -->
-                      <div class="d-flex border-top py-2 px-1">
-                        <div class="col-2">
+                      <div class="d-flex border-top py-2 px-1" data-astro-cid-5behfzqs>
+                        <div class="col-2" data-astro-cid-5behfzqs>
                           <img
                             src="./assets/img/default-150x150.png"
                             alt="Product Image"
                             class="img-size-50"
+                            data-astro-cid-5behfzqs
                           />
                         </div>
-                        <div class="col-10">
-                          <a href="javascript:void(0)" class="fw-bold">
+                        <div class="col-10" data-astro-cid-5behfzqs>
+                          <a href="javascript:void(0)" class="fw-bold" data-astro-cid-5behfzqs>
                             Bicycle
-                            <span class="badge text-bg-info float-end"> $700 </span>
+                            <span class="badge text-bg-info float-end" data-astro-cid-5behfzqs>
+                              $700
+                            </span>
                           </a>
-                          <div class="text-truncate">
+                          <div class="text-truncate" data-astro-cid-5behfzqs>
                             26" Mongoose Dolomite Men's 7-speed, Navy Blue.
                           </div>
                         </div>
                       </div>
                       <!-- /.item -->
-                      <div class="d-flex border-top py-2 px-1">
-                        <div class="col-2">
+                      <div class="d-flex border-top py-2 px-1" data-astro-cid-5behfzqs>
+                        <div class="col-2" data-astro-cid-5behfzqs>
                           <img
                             src="./assets/img/default-150x150.png"
                             alt="Product Image"
                             class="img-size-50"
+                            data-astro-cid-5behfzqs
                           />
                         </div>
-                        <div class="col-10">
-                          <a href="javascript:void(0)" class="fw-bold">
+                        <div class="col-10" data-astro-cid-5behfzqs>
+                          <a href="javascript:void(0)" class="fw-bold" data-astro-cid-5behfzqs>
                             Xbox One
-                            <span class="badge text-bg-danger float-end"> $350 </span>
+                            <span class="badge text-bg-danger float-end" data-astro-cid-5behfzqs>
+                              $350
+                            </span>
                           </a>
-                          <div class="text-truncate">
+                          <div class="text-truncate" data-astro-cid-5behfzqs>
                             Xbox One Console Bundle with Halo Master Chief Collection.
                           </div>
                         </div>
                       </div>
                       <!-- /.item -->
-                      <div class="d-flex border-top py-2 px-1">
-                        <div class="col-2">
+                      <div class="d-flex border-top py-2 px-1" data-astro-cid-5behfzqs>
+                        <div class="col-2" data-astro-cid-5behfzqs>
                           <img
                             src="./assets/img/default-150x150.png"
                             alt="Product Image"
                             class="img-size-50"
+                            data-astro-cid-5behfzqs
                           />
                         </div>
-                        <div class="col-10">
-                          <a href="javascript:void(0)" class="fw-bold">
+                        <div class="col-10" data-astro-cid-5behfzqs>
+                          <a href="javascript:void(0)" class="fw-bold" data-astro-cid-5behfzqs>
                             PlayStation 4
-                            <span class="badge text-bg-success float-end"> $399 </span>
+                            <span class="badge text-bg-success float-end" data-astro-cid-5behfzqs>
+                              $399
+                            </span>
                           </a>
-                          <div class="text-truncate">PlayStation 4 500GB Console (PS4)</div>
+                          <div class="text-truncate" data-astro-cid-5behfzqs>
+                            PlayStation 4 500GB Console (PS4)
+                          </div>
                         </div>
                       </div>
                       <!-- /.item -->
                     </div>
                   </div>
                   <!-- /.card-body -->
-                  <div class="card-footer text-center">
-                    <a href="javascript:void(0)" class="uppercase"> View All Products </a>
+                  <div class="card-footer text-center" data-astro-cid-5behfzqs>
+                    <a href="javascript:void(0)" class="uppercase" data-astro-cid-5behfzqs>
+                      View All Products
+                    </a>
                   </div>
                   <!-- /.card-footer -->
                 </div>
@@ -1866,6 +2312,68 @@
       });
     </script>
     <!--end::OverlayScrollbars Configure-->
+    <script type="module">
+      const a = document.getElementById('particle-container');
+      a &&
+        a.addEventListener('mousemove', (n) => {
+          const e = document.createElement('div');
+          e.className = 'particle';
+          const s = a.getBoundingClientRect(),
+            i = n.clientX - s.left,
+            d = n.clientY - s.top;
+          ((e.style.left = i + 'px'),
+            (e.style.top = d + 'px'),
+            a.appendChild(e),
+            setTimeout(() => {
+              e.remove();
+            }, 3e3));
+        });
+      const l = document.createElement('button');
+      l.className = 'chat-button';
+      l.innerHTML = '💬';
+      document.body.appendChild(l);
+      const t = document.createElement('div');
+      t.className = 'chat-window';
+      t.innerHTML = `
+        <div class="chat-header">
+          <h3>Chat Support</h3>
+          <button class="chat-close">&times;</button>
+        </div>
+        <div class="chat-messages">
+          <div class="message bot">Hello! How can I assist you today?</div>
+        </div>
+        <div class="chat-input">
+          <input type="text" placeholder="Type your message..." />
+        </div>
+      `;
+      document.body.appendChild(t);
+      l.addEventListener('click', () => {
+        t.classList.toggle('open');
+      });
+      const r = t.querySelector('.chat-close');
+      r.addEventListener('click', () => {
+        t.classList.remove('open');
+      });
+      const o = t.querySelector('.chat-input input'),
+        c = t.querySelector('.chat-messages');
+      o.addEventListener('keydown', (n) => {
+        if (n.key === 'Enter' && o.value.trim()) {
+          const e = document.createElement('div');
+          ((e.className = 'message user'),
+            (e.textContent = o.value),
+            c.appendChild(e),
+            (o.value = ''),
+            (c.scrollTop = c.scrollHeight),
+            setTimeout(() => {
+              const s = document.createElement('div');
+              ((s.className = 'message bot'),
+                (s.textContent = 'This is a mock response. Your message has been received.'),
+                c.appendChild(s),
+                (c.scrollTop = c.scrollHeight));
+            }, 1e3));
+        }
+      });
+    </script>
 
     <!-- OPTIONAL SCRIPTS -->
 

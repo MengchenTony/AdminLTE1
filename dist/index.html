@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-astro-cid-nwjgxnjm>
   <!--begin::Head-->
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
@@ -77,12 +77,119 @@
       integrity="sha256-+uGLJmmTKOqBr+2E6KDYs/NRsHxSkONXFHUL0fy2O/4="
       crossorigin="anonymous"
     />
+    <style>
+      .card[data-astro-cid-nwjgxnjm],
+      .small-box[data-astro-cid-nwjgxnjm],
+      .app-content-header[data-astro-cid-nwjgxnjm],
+      .app-content[data-astro-cid-nwjgxnjm] {
+        background: #ffffff1a;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 16px;
+        transition: all 0.3s ease;
+      }
+      .small-box[data-astro-cid-nwjgxnjm]:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px #0000004d;
+      }
+      .card[data-astro-cid-nwjgxnjm]:hover {
+        box-shadow: 0 15px 40px #0000004d;
+      }
+      #three-background[data-astro-cid-nwjgxnjm] {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+      }
+      .chat-button[data-astro-cid-nwjgxnjm] {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        border: none;
+        border-radius: 50%;
+        color: #fff;
+        font-size: 24px;
+        cursor: pointer;
+        box-shadow: 0 5px 15px #0000004d;
+        transition: all 0.3s ease;
+        z-index: 1000;
+      }
+      .chat-button[data-astro-cid-nwjgxnjm]:hover {
+        transform: scale(1.1) rotate(90deg);
+        box-shadow: 0 10px 25px #0006;
+      }
+      .chat-window[data-astro-cid-nwjgxnjm] {
+        position: fixed;
+        bottom: 100px;
+        right: 20px;
+        width: 350px;
+        height: 450px;
+        background: #fffffff2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 16px;
+        box-shadow: 0 15px 40px #0000004d;
+        z-index: 1000;
+        display: none;
+        flex-direction: column;
+      }
+      .chat-window[data-astro-cid-nwjgxnjm].show {
+        display: flex;
+      }
+      .chat-header[data-astro-cid-nwjgxnjm] {
+        padding: 20px;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: #fff;
+        border-radius: 16px 16px 0 0;
+      }
+      .chat-messages[data-astro-cid-nwjgxnjm] {
+        flex: 1;
+        padding: 20px;
+        overflow-y: auto;
+      }
+      .chat-input[data-astro-cid-nwjgxnjm] {
+        padding: 20px;
+        border-top: 1px solid rgba(0, 0, 0, 0.1);
+      }
+      .chat-input[data-astro-cid-nwjgxnjm] input[data-astro-cid-nwjgxnjm] {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid rgba(0, 0, 0, 0.2);
+        border-radius: 25px;
+        outline: none;
+      }
+      .message[data-astro-cid-nwjgxnjm] {
+        margin-bottom: 15px;
+        padding: 10px 15px;
+        border-radius: 15px;
+        max-width: 80%;
+      }
+      .message[data-astro-cid-nwjgxnjm].user {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: #fff;
+        margin-left: auto;
+      }
+      .message[data-astro-cid-nwjgxnjm].bot {
+        background: #0000001a;
+        color: #333;
+      }
+    </style>
   </head>
   <!--end::Head-->
   <!--begin::Body-->
-  <body class="layout-fixed sidebar-expand-lg bg-body-tertiary">
+  <body class="layout-fixed sidebar-expand-lg bg-body-tertiary" data-astro-cid-nwjgxnjm>
+    <!-- Custom CSS for tech theme -->
+
+    <!-- 3D Background -->
+    <div id="three-background" data-astro-cid-nwjgxnjm></div>
+
     <!--begin::App Wrapper-->
-    <div class="app-wrapper">
+    <div class="app-wrapper" data-astro-cid-nwjgxnjm>
       <!--begin::Header-->
       <nav class="app-header navbar navbar-expand bg-body">
         <!--begin::Container-->
@@ -771,20 +878,24 @@
       </aside>
       <!--end::Sidebar-->
       <!--begin::App Main-->
-      <main class="app-main">
+      <main class="app-main" data-astro-cid-nwjgxnjm>
         <!--begin::App Content Header-->
-        <div class="app-content-header">
+        <div class="app-content-header" data-astro-cid-nwjgxnjm>
           <!--begin::Container-->
-          <div class="container-fluid">
+          <div class="container-fluid" data-astro-cid-nwjgxnjm>
             <!--begin::Row-->
-            <div class="row">
-              <div class="col-sm-6">
-                <h3 class="mb-0">Dashboard</h3>
+            <div class="row" data-astro-cid-nwjgxnjm>
+              <div class="col-sm-6" data-astro-cid-nwjgxnjm>
+                <h3 class="mb-0" data-astro-cid-nwjgxnjm>Dashboard</h3>
               </div>
-              <div class="col-sm-6">
-                <ol class="breadcrumb float-sm-end">
-                  <li class="breadcrumb-item"><a href="#">Home</a></li>
-                  <li class="breadcrumb-item active" aria-current="page">Dashboard</li>
+              <div class="col-sm-6" data-astro-cid-nwjgxnjm>
+                <ol class="breadcrumb float-sm-end" data-astro-cid-nwjgxnjm>
+                  <li class="breadcrumb-item" data-astro-cid-nwjgxnjm>
+                    <a href="#" data-astro-cid-nwjgxnjm>Home</a>
+                  </li>
+                  <li class="breadcrumb-item active" aria-current="page" data-astro-cid-nwjgxnjm>
+                    Dashboard
+                  </li>
                 </ol>
               </div>
             </div>
@@ -794,19 +905,19 @@
         </div>
         <!--end::App Content Header-->
         <!--begin::App Content-->
-        <div class="app-content">
+        <div class="app-content" data-astro-cid-nwjgxnjm>
           <!--begin::Container-->
-          <div class="container-fluid">
+          <div class="container-fluid" data-astro-cid-nwjgxnjm>
             <!--begin::Row-->
-            <div class="row">
+            <div class="row" data-astro-cid-nwjgxnjm>
               <!--begin::Col-->
-              <div class="col-lg-3 col-6">
+              <div class="col-lg-3 col-6" data-astro-cid-nwjgxnjm>
                 <!--begin::Small Box Widget 1-->
-                <div class="small-box text-bg-primary">
-                  <div class="inner">
-                    <h3>150</h3>
+                <div class="small-box text-bg-primary" data-astro-cid-nwjgxnjm>
+                  <div class="inner" data-astro-cid-nwjgxnjm>
+                    <h3 data-astro-cid-nwjgxnjm>150</h3>
 
-                    <p>New Orders</p>
+                    <p data-astro-cid-nwjgxnjm>New Orders</p>
                   </div>
                   <svg
                     class="small-box-icon"
@@ -814,28 +925,33 @@
                     viewBox="0 0 24 24"
                     xmlns="http://www.w3.org/2000/svg"
                     aria-hidden="true"
+                    data-astro-cid-nwjgxnjm
                   >
                     <path
                       d="M2.25 2.25a.75.75 0 000 1.5h1.386c.17 0 .318.114.362.278l2.558 9.592a3.752 3.752 0 00-2.806 3.63c0 .414.336.75.75.75h15.75a.75.75 0 000-1.5H5.378A2.25 2.25 0 017.5 15h11.218a.75.75 0 00.674-.421 60.358 60.358 0 002.96-7.228.75.75 0 00-.525-.965A60.864 60.864 0 005.68 4.509l-.232-.867A1.875 1.875 0 003.636 2.25H2.25zM3.75 20.25a1.5 1.5 0 113 0 1.5 1.5 0 01-3 0zM16.5 20.25a1.5 1.5 0 113 0 1.5 1.5 0 01-3 0z"
+                      data-astro-cid-nwjgxnjm
                     ></path>
                   </svg>
                   <a
                     href="#"
                     class="small-box-footer link-light link-underline-opacity-0 link-underline-opacity-50-hover"
+                    data-astro-cid-nwjgxnjm
                   >
-                    More info <i class="bi bi-link-45deg"></i>
+                    More info <i class="bi bi-link-45deg" data-astro-cid-nwjgxnjm></i>
                   </a>
                 </div>
                 <!--end::Small Box Widget 1-->
               </div>
               <!--end::Col-->
-              <div class="col-lg-3 col-6">
+              <div class="col-lg-3 col-6" data-astro-cid-nwjgxnjm>
                 <!--begin::Small Box Widget 2-->
-                <div class="small-box text-bg-success">
-                  <div class="inner">
-                    <h3>53<sup class="fs-5">%</sup></h3>
+                <div class="small-box text-bg-success" data-astro-cid-nwjgxnjm>
+                  <div class="inner" data-astro-cid-nwjgxnjm>
+                    <h3 data-astro-cid-nwjgxnjm>
+                      53<sup class="fs-5" data-astro-cid-nwjgxnjm>%</sup>
+                    </h3>
 
-                    <p>Bounce Rate</p>
+                    <p data-astro-cid-nwjgxnjm>Bounce Rate</p>
                   </div>
                   <svg
                     class="small-box-icon"
@@ -843,28 +959,31 @@
                     viewBox="0 0 24 24"
                     xmlns="http://www.w3.org/2000/svg"
                     aria-hidden="true"
+                    data-astro-cid-nwjgxnjm
                   >
                     <path
                       d="M18.375 2.25c-1.035 0-1.875.84-1.875 1.875v15.75c0 1.035.84 1.875 1.875 1.875h.75c1.035 0 1.875-.84 1.875-1.875V4.125c0-1.036-.84-1.875-1.875-1.875h-.75zM9.75 8.625c0-1.036.84-1.875 1.875-1.875h.75c1.036 0 1.875.84 1.875 1.875v11.25c0 1.035-.84 1.875-1.875 1.875h-.75a1.875 1.875 0 01-1.875-1.875V8.625zM3 13.125c0-1.036.84-1.875 1.875-1.875h.75c1.036 0 1.875.84 1.875 1.875v6.75c0 1.035-.84 1.875-1.875 1.875h-.75A1.875 1.875 0 013 19.875v-6.75z"
+                      data-astro-cid-nwjgxnjm
                     ></path>
                   </svg>
                   <a
                     href="#"
                     class="small-box-footer link-light link-underline-opacity-0 link-underline-opacity-50-hover"
+                    data-astro-cid-nwjgxnjm
                   >
-                    More info <i class="bi bi-link-45deg"></i>
+                    More info <i class="bi bi-link-45deg" data-astro-cid-nwjgxnjm></i>
                   </a>
                 </div>
                 <!--end::Small Box Widget 2-->
               </div>
               <!--end::Col-->
-              <div class="col-lg-3 col-6">
+              <div class="col-lg-3 col-6" data-astro-cid-nwjgxnjm>
                 <!--begin::Small Box Widget 3-->
-                <div class="small-box text-bg-warning">
-                  <div class="inner">
-                    <h3>44</h3>
+                <div class="small-box text-bg-warning" data-astro-cid-nwjgxnjm>
+                  <div class="inner" data-astro-cid-nwjgxnjm>
+                    <h3 data-astro-cid-nwjgxnjm>44</h3>
 
-                    <p>User Registrations</p>
+                    <p data-astro-cid-nwjgxnjm>User Registrations</p>
                   </div>
                   <svg
                     class="small-box-icon"
@@ -872,28 +991,31 @@
                     viewBox="0 0 24 24"
                     xmlns="http://www.w3.org/2000/svg"
                     aria-hidden="true"
+                    data-astro-cid-nwjgxnjm
                   >
                     <path
                       d="M6.25 6.375a4.125 4.125 0 118.25 0 4.125 4.125 0 01-8.25 0zM3.25 19.125a7.125 7.125 0 0114.25 0v.003l-.001.119a.75.75 0 01-.363.63 13.067 13.067 0 01-6.761 1.873c-2.472 0-4.786-.684-6.76-1.873a.75.75 0 01-.364-.63l-.001-.122zM19.75 7.5a.75.75 0 00-1.5 0v2.25H16a.75.75 0 000 1.5h2.25v2.25a.75.75 0 001.5 0v-2.25H22a.75.75 0 000-1.5h-2.25V7.5z"
+                      data-astro-cid-nwjgxnjm
                     ></path>
                   </svg>
                   <a
                     href="#"
                     class="small-box-footer link-dark link-underline-opacity-0 link-underline-opacity-50-hover"
+                    data-astro-cid-nwjgxnjm
                   >
-                    More info <i class="bi bi-link-45deg"></i>
+                    More info <i class="bi bi-link-45deg" data-astro-cid-nwjgxnjm></i>
                   </a>
                 </div>
                 <!--end::Small Box Widget 3-->
               </div>
               <!--end::Col-->
-              <div class="col-lg-3 col-6">
+              <div class="col-lg-3 col-6" data-astro-cid-nwjgxnjm>
                 <!--begin::Small Box Widget 4-->
-                <div class="small-box text-bg-danger">
-                  <div class="inner">
-                    <h3>65</h3>
+                <div class="small-box text-bg-danger" data-astro-cid-nwjgxnjm>
+                  <div class="inner" data-astro-cid-nwjgxnjm>
+                    <h3 data-astro-cid-nwjgxnjm>65</h3>
 
-                    <p>Unique Visitors</p>
+                    <p data-astro-cid-nwjgxnjm>Unique Visitors</p>
                   </div>
                   <svg
                     class="small-box-icon"
@@ -901,23 +1023,27 @@
                     viewBox="0 0 24 24"
                     xmlns="http://www.w3.org/2000/svg"
                     aria-hidden="true"
+                    data-astro-cid-nwjgxnjm
                   >
                     <path
                       clip-rule="evenodd"
                       fill-rule="evenodd"
                       d="M2.25 13.5a8.25 8.25 0 018.25-8.25.75.75 0 01.75.75v6.75H18a.75.75 0 01.75.75 8.25 8.25 0 01-16.5 0z"
+                      data-astro-cid-nwjgxnjm
                     ></path>
                     <path
                       clip-rule="evenodd"
                       fill-rule="evenodd"
                       d="M12.75 3a.75.75 0 01.75-.75 8.25 8.25 0 018.25 8.25.75.75 0 01-.75.75h-7.5a.75.75 0 01-.75-.75V3z"
+                      data-astro-cid-nwjgxnjm
                     ></path>
                   </svg>
                   <a
                     href="#"
                     class="small-box-footer link-light link-underline-opacity-0 link-underline-opacity-50-hover"
+                    data-astro-cid-nwjgxnjm
                   >
-                    More info <i class="bi bi-link-45deg"></i>
+                    More info <i class="bi bi-link-45deg" data-astro-cid-nwjgxnjm></i>
                   </a>
                 </div>
                 <!--end::Small Box Widget 4-->
@@ -926,62 +1052,88 @@
             </div>
             <!--end::Row-->
             <!--begin::Row-->
-            <div class="row">
+            <div class="row" data-astro-cid-nwjgxnjm>
               <!-- Start col -->
-              <div class="col-lg-7 connectedSortable">
-                <div class="card mb-4">
-                  <div class="card-header">
-                    <h3 class="card-title">Sales Value</h3>
+              <div class="col-lg-7 connectedSortable" data-astro-cid-nwjgxnjm>
+                <div class="card mb-4" data-astro-cid-nwjgxnjm>
+                  <div class="card-header" data-astro-cid-nwjgxnjm>
+                    <h3 class="card-title" data-astro-cid-nwjgxnjm>Sales Value</h3>
                   </div>
 
-                  <div class="card-body">
-                    <div id="revenue-chart"></div>
+                  <div class="card-body" data-astro-cid-nwjgxnjm>
+                    <div id="revenue-chart" data-astro-cid-nwjgxnjm></div>
                   </div>
                 </div>
                 <!-- /.card -->
 
                 <!-- DIRECT CHAT -->
-                <div class="card direct-chat direct-chat-primary mb-4">
-                  <div class="card-header">
-                    <h3 class="card-title">Direct Chat</h3>
+                <div class="card direct-chat direct-chat-primary mb-4" data-astro-cid-nwjgxnjm>
+                  <div class="card-header" data-astro-cid-nwjgxnjm>
+                    <h3 class="card-title" data-astro-cid-nwjgxnjm>Direct Chat</h3>
 
-                    <div class="card-tools">
-                      <span title="3 New Messages" class="badge text-bg-primary"> 3 </span>
-                      <button type="button" class="btn btn-tool" data-lte-toggle="card-collapse">
-                        <i data-lte-icon="expand" class="bi bi-plus-lg"></i>
-                        <i data-lte-icon="collapse" class="bi bi-dash-lg"></i>
+                    <div class="card-tools" data-astro-cid-nwjgxnjm>
+                      <span
+                        title="3 New Messages"
+                        class="badge text-bg-primary"
+                        data-astro-cid-nwjgxnjm
+                      >
+                        3
+                      </span>
+                      <button
+                        type="button"
+                        class="btn btn-tool"
+                        data-lte-toggle="card-collapse"
+                        data-astro-cid-nwjgxnjm
+                      >
+                        <i data-lte-icon="expand" class="bi bi-plus-lg" data-astro-cid-nwjgxnjm></i>
+                        <i
+                          data-lte-icon="collapse"
+                          class="bi bi-dash-lg"
+                          data-astro-cid-nwjgxnjm
+                        ></i>
                       </button>
                       <button
                         type="button"
                         class="btn btn-tool"
                         title="Contacts"
                         data-lte-toggle="chat-pane"
+                        data-astro-cid-nwjgxnjm
                       >
-                        <i class="bi bi-chat-text-fill"></i>
+                        <i class="bi bi-chat-text-fill" data-astro-cid-nwjgxnjm></i>
                       </button>
-                      <button type="button" class="btn btn-tool" data-lte-toggle="card-remove">
-                        <i class="bi bi-x-lg"></i>
+                      <button
+                        type="button"
+                        class="btn btn-tool"
+                        data-lte-toggle="card-remove"
+                        data-astro-cid-nwjgxnjm
+                      >
+                        <i class="bi bi-x-lg" data-astro-cid-nwjgxnjm></i>
                       </button>
                     </div>
                   </div>
                   <!-- /.card-header -->
-                  <div class="card-body">
+                  <div class="card-body" data-astro-cid-nwjgxnjm>
                     <!-- Conversations are loaded here -->
-                    <div class="direct-chat-messages">
+                    <div class="direct-chat-messages" data-astro-cid-nwjgxnjm>
                       <!-- Message. Default to the start -->
-                      <div class="direct-chat-msg">
-                        <div class="direct-chat-infos clearfix">
-                          <span class="direct-chat-name float-start"> Alexander Pierce </span>
-                          <span class="direct-chat-timestamp float-end"> 23 Jan 2:00 pm </span>
+                      <div class="direct-chat-msg" data-astro-cid-nwjgxnjm>
+                        <div class="direct-chat-infos clearfix" data-astro-cid-nwjgxnjm>
+                          <span class="direct-chat-name float-start" data-astro-cid-nwjgxnjm>
+                            Alexander Pierce
+                          </span>
+                          <span class="direct-chat-timestamp float-end" data-astro-cid-nwjgxnjm>
+                            23 Jan 2:00 pm
+                          </span>
                         </div>
                         <!-- /.direct-chat-infos -->
                         <img
                           class="direct-chat-img"
                           src="./assets/img/user1-128x128.jpg"
                           alt="message user image"
+                          data-astro-cid-nwjgxnjm
                         />
                         <!-- /.direct-chat-img -->
-                        <div class="direct-chat-text">
+                        <div class="direct-chat-text" data-astro-cid-nwjgxnjm>
                           Is this template really for free? That's unbelievable!
                         </div>
                         <!-- /.direct-chat-text -->
@@ -989,37 +1141,49 @@
                       <!-- /.direct-chat-msg -->
 
                       <!-- Message to the end -->
-                      <div class="direct-chat-msg end">
-                        <div class="direct-chat-infos clearfix">
-                          <span class="direct-chat-name float-end"> Sarah Bullock </span>
-                          <span class="direct-chat-timestamp float-start"> 23 Jan 2:05 pm </span>
+                      <div class="direct-chat-msg end" data-astro-cid-nwjgxnjm>
+                        <div class="direct-chat-infos clearfix" data-astro-cid-nwjgxnjm>
+                          <span class="direct-chat-name float-end" data-astro-cid-nwjgxnjm>
+                            Sarah Bullock
+                          </span>
+                          <span class="direct-chat-timestamp float-start" data-astro-cid-nwjgxnjm>
+                            23 Jan 2:05 pm
+                          </span>
                         </div>
                         <!-- /.direct-chat-infos -->
                         <img
                           class="direct-chat-img"
                           src="./assets/img/user3-128x128.jpg"
                           alt="message user image"
+                          data-astro-cid-nwjgxnjm
                         />
                         <!-- /.direct-chat-img -->
-                        <div class="direct-chat-text">You better believe it!</div>
+                        <div class="direct-chat-text" data-astro-cid-nwjgxnjm>
+                          You better believe it!
+                        </div>
                         <!-- /.direct-chat-text -->
                       </div>
                       <!-- /.direct-chat-msg -->
 
                       <!-- Message. Default to the start -->
-                      <div class="direct-chat-msg">
-                        <div class="direct-chat-infos clearfix">
-                          <span class="direct-chat-name float-start"> Alexander Pierce </span>
-                          <span class="direct-chat-timestamp float-end"> 23 Jan 5:37 pm </span>
+                      <div class="direct-chat-msg" data-astro-cid-nwjgxnjm>
+                        <div class="direct-chat-infos clearfix" data-astro-cid-nwjgxnjm>
+                          <span class="direct-chat-name float-start" data-astro-cid-nwjgxnjm>
+                            Alexander Pierce
+                          </span>
+                          <span class="direct-chat-timestamp float-end" data-astro-cid-nwjgxnjm>
+                            23 Jan 5:37 pm
+                          </span>
                         </div>
                         <!-- /.direct-chat-infos -->
                         <img
                           class="direct-chat-img"
                           src="./assets/img/user1-128x128.jpg"
                           alt="message user image"
+                          data-astro-cid-nwjgxnjm
                         />
                         <!-- /.direct-chat-img -->
-                        <div class="direct-chat-text">
+                        <div class="direct-chat-text" data-astro-cid-nwjgxnjm>
                           Working with AdminLTE on a great new app! Wanna join?
                         </div>
                         <!-- /.direct-chat-text -->
@@ -1027,19 +1191,24 @@
                       <!-- /.direct-chat-msg -->
 
                       <!-- Message to the end -->
-                      <div class="direct-chat-msg end">
-                        <div class="direct-chat-infos clearfix">
-                          <span class="direct-chat-name float-end"> Sarah Bullock </span>
-                          <span class="direct-chat-timestamp float-start"> 23 Jan 6:10 pm </span>
+                      <div class="direct-chat-msg end" data-astro-cid-nwjgxnjm>
+                        <div class="direct-chat-infos clearfix" data-astro-cid-nwjgxnjm>
+                          <span class="direct-chat-name float-end" data-astro-cid-nwjgxnjm>
+                            Sarah Bullock
+                          </span>
+                          <span class="direct-chat-timestamp float-start" data-astro-cid-nwjgxnjm>
+                            23 Jan 6:10 pm
+                          </span>
                         </div>
                         <!-- /.direct-chat-infos -->
                         <img
                           class="direct-chat-img"
                           src="./assets/img/user3-128x128.jpg"
                           alt="message user image"
+                          data-astro-cid-nwjgxnjm
                         />
                         <!-- /.direct-chat-img -->
-                        <div class="direct-chat-text">I would love to.</div>
+                        <div class="direct-chat-text" data-astro-cid-nwjgxnjm>I would love to.</div>
                         <!-- /.direct-chat-text -->
                       </div>
                       <!-- /.direct-chat-msg -->
@@ -1047,117 +1216,147 @@
                     <!-- /.direct-chat-messages-->
 
                     <!-- Contacts are loaded here -->
-                    <div class="direct-chat-contacts">
-                      <ul class="contacts-list">
-                        <li>
-                          <a href="#">
+                    <div class="direct-chat-contacts" data-astro-cid-nwjgxnjm>
+                      <ul class="contacts-list" data-astro-cid-nwjgxnjm>
+                        <li data-astro-cid-nwjgxnjm>
+                          <a href="#" data-astro-cid-nwjgxnjm>
                             <img
                               class="contacts-list-img"
                               src="./assets/img/user1-128x128.jpg"
                               alt="User Avatar"
+                              data-astro-cid-nwjgxnjm
                             />
 
-                            <div class="contacts-list-info">
-                              <span class="contacts-list-name">
+                            <div class="contacts-list-info" data-astro-cid-nwjgxnjm>
+                              <span class="contacts-list-name" data-astro-cid-nwjgxnjm>
                                 Count Dracula
-                                <small class="contacts-list-date float-end"> 2/28/2023 </small>
+                                <small class="contacts-list-date float-end" data-astro-cid-nwjgxnjm>
+                                  2/28/2023
+                                </small>
                               </span>
-                              <span class="contacts-list-msg"> How have you been? I was... </span>
+                              <span class="contacts-list-msg" data-astro-cid-nwjgxnjm>
+                                How have you been? I was...
+                              </span>
                             </div>
                             <!-- /.contacts-list-info -->
                           </a>
                         </li>
                         <!-- End Contact Item -->
-                        <li>
-                          <a href="#">
+                        <li data-astro-cid-nwjgxnjm>
+                          <a href="#" data-astro-cid-nwjgxnjm>
                             <img
                               class="contacts-list-img"
                               src="./assets/img/user7-128x128.jpg"
                               alt="User Avatar"
+                              data-astro-cid-nwjgxnjm
                             />
 
-                            <div class="contacts-list-info">
-                              <span class="contacts-list-name">
+                            <div class="contacts-list-info" data-astro-cid-nwjgxnjm>
+                              <span class="contacts-list-name" data-astro-cid-nwjgxnjm>
                                 Sarah Doe
-                                <small class="contacts-list-date float-end"> 2/23/2023 </small>
+                                <small class="contacts-list-date float-end" data-astro-cid-nwjgxnjm>
+                                  2/23/2023
+                                </small>
                               </span>
-                              <span class="contacts-list-msg"> I will be waiting for... </span>
+                              <span class="contacts-list-msg" data-astro-cid-nwjgxnjm>
+                                I will be waiting for...
+                              </span>
                             </div>
                             <!-- /.contacts-list-info -->
                           </a>
                         </li>
                         <!-- End Contact Item -->
-                        <li>
-                          <a href="#">
+                        <li data-astro-cid-nwjgxnjm>
+                          <a href="#" data-astro-cid-nwjgxnjm>
                             <img
                               class="contacts-list-img"
                               src="./assets/img/user3-128x128.jpg"
                               alt="User Avatar"
+                              data-astro-cid-nwjgxnjm
                             />
 
-                            <div class="contacts-list-info">
-                              <span class="contacts-list-name">
+                            <div class="contacts-list-info" data-astro-cid-nwjgxnjm>
+                              <span class="contacts-list-name" data-astro-cid-nwjgxnjm>
                                 Nadia Jolie
-                                <small class="contacts-list-date float-end"> 2/20/2023 </small>
+                                <small class="contacts-list-date float-end" data-astro-cid-nwjgxnjm>
+                                  2/20/2023
+                                </small>
                               </span>
-                              <span class="contacts-list-msg"> I'll call you back at... </span>
+                              <span class="contacts-list-msg" data-astro-cid-nwjgxnjm>
+                                I'll call you back at...
+                              </span>
                             </div>
                             <!-- /.contacts-list-info -->
                           </a>
                         </li>
                         <!-- End Contact Item -->
-                        <li>
-                          <a href="#">
+                        <li data-astro-cid-nwjgxnjm>
+                          <a href="#" data-astro-cid-nwjgxnjm>
                             <img
                               class="contacts-list-img"
                               src="./assets/img/user5-128x128.jpg"
                               alt="User Avatar"
+                              data-astro-cid-nwjgxnjm
                             />
 
-                            <div class="contacts-list-info">
-                              <span class="contacts-list-name">
+                            <div class="contacts-list-info" data-astro-cid-nwjgxnjm>
+                              <span class="contacts-list-name" data-astro-cid-nwjgxnjm>
                                 Nora S. Vans
-                                <small class="contacts-list-date float-end"> 2/10/2023 </small>
+                                <small class="contacts-list-date float-end" data-astro-cid-nwjgxnjm>
+                                  2/10/2023
+                                </small>
                               </span>
-                              <span class="contacts-list-msg"> Where is your new... </span>
+                              <span class="contacts-list-msg" data-astro-cid-nwjgxnjm>
+                                Where is your new...
+                              </span>
                             </div>
                             <!-- /.contacts-list-info -->
                           </a>
                         </li>
                         <!-- End Contact Item -->
-                        <li>
-                          <a href="#">
+                        <li data-astro-cid-nwjgxnjm>
+                          <a href="#" data-astro-cid-nwjgxnjm>
                             <img
                               class="contacts-list-img"
                               src="./assets/img/user6-128x128.jpg"
                               alt="User Avatar"
+                              data-astro-cid-nwjgxnjm
                             />
 
-                            <div class="contacts-list-info">
-                              <span class="contacts-list-name">
+                            <div class="contacts-list-info" data-astro-cid-nwjgxnjm>
+                              <span class="contacts-list-name" data-astro-cid-nwjgxnjm>
                                 John K.
-                                <small class="contacts-list-date float-end"> 1/27/2023 </small>
+                                <small class="contacts-list-date float-end" data-astro-cid-nwjgxnjm>
+                                  1/27/2023
+                                </small>
                               </span>
-                              <span class="contacts-list-msg"> Can I take a look at... </span>
+                              <span class="contacts-list-msg" data-astro-cid-nwjgxnjm>
+                                Can I take a look at...
+                              </span>
                             </div>
                             <!-- /.contacts-list-info -->
                           </a>
                         </li>
                         <!-- End Contact Item -->
-                        <li>
-                          <a href="#">
+                        <li data-astro-cid-nwjgxnjm>
+                          <a href="#" data-astro-cid-nwjgxnjm>
                             <img
                               class="contacts-list-img"
                               src="./assets/img/user8-128x128.jpg"
                               alt="User Avatar"
+                              data-astro-cid-nwjgxnjm
                             />
 
-                            <div class="contacts-list-info">
-                              <span class="contacts-list-name">
+                            <div class="contacts-list-info" data-astro-cid-nwjgxnjm>
+                              <span class="contacts-list-name" data-astro-cid-nwjgxnjm>
                                 Kenneth M.
-                                <small class="contacts-list-date float-end"> 1/4/2023 </small>
+                                <small class="contacts-list-date float-end" data-astro-cid-nwjgxnjm>
+                                  1/4/2023
+                                </small>
                               </span>
-                              <span class="contacts-list-msg"> Never mind I found... </span>
+                              <span class="contacts-list-msg" data-astro-cid-nwjgxnjm>
+                                Never mind I found...
+                              </span>
                             </div>
                             <!-- /.contacts-list-info -->
                           </a>
@@ -1169,17 +1368,20 @@
                     <!-- /.direct-chat-pane -->
                   </div>
                   <!-- /.card-body -->
-                  <div class="card-footer">
-                    <form action="#" method="post">
-                      <div class="input-group">
+                  <div class="card-footer" data-astro-cid-nwjgxnjm>
+                    <form action="#" method="post" data-astro-cid-nwjgxnjm>
+                      <div class="input-group" data-astro-cid-nwjgxnjm>
                         <input
                           type="text"
                           name="message"
                           placeholder="Type Message ..."
                           class="form-control"
+                          data-astro-cid-nwjgxnjm
                         />
-                        <span class="input-group-append">
-                          <button type="button" class="btn btn-primary">Send</button>
+                        <span class="input-group-append" data-astro-cid-nwjgxnjm>
+                          <button type="button" class="btn btn-primary" data-astro-cid-nwjgxnjm>
+                            Send
+                          </button>
                         </span>
                       </div>
                     </form>
@@ -1191,38 +1393,46 @@
               <!-- /.Start col -->
 
               <!-- Start col -->
-              <div class="col-lg-5 connectedSortable">
-                <div class="card text-white bg-primary bg-gradient border-primary mb-4">
-                  <div class="card-header border-0">
-                    <h3 class="card-title">Sales Value</h3>
-                    <div class="card-tools">
+              <div class="col-lg-5 connectedSortable" data-astro-cid-nwjgxnjm>
+                <div
+                  class="card text-white bg-primary bg-gradient border-primary mb-4"
+                  data-astro-cid-nwjgxnjm
+                >
+                  <div class="card-header border-0" data-astro-cid-nwjgxnjm>
+                    <h3 class="card-title" data-astro-cid-nwjgxnjm>Sales Value</h3>
+                    <div class="card-tools" data-astro-cid-nwjgxnjm>
                       <button
                         type="button"
                         class="btn btn-primary btn-sm"
                         data-lte-toggle="card-collapse"
+                        data-astro-cid-nwjgxnjm
                       >
-                        <i data-lte-icon="expand" class="bi bi-plus-lg"></i>
-                        <i data-lte-icon="collapse" class="bi bi-dash-lg"></i>
+                        <i data-lte-icon="expand" class="bi bi-plus-lg" data-astro-cid-nwjgxnjm></i>
+                        <i
+                          data-lte-icon="collapse"
+                          class="bi bi-dash-lg"
+                          data-astro-cid-nwjgxnjm
+                        ></i>
                       </button>
                     </div>
                   </div>
-                  <div class="card-body">
-                    <div id="world-map" style="height: 220px"></div>
+                  <div class="card-body" data-astro-cid-nwjgxnjm>
+                    <div id="world-map" style="height: 220px" data-astro-cid-nwjgxnjm></div>
                   </div>
-                  <div class="card-footer border-0">
+                  <div class="card-footer border-0" data-astro-cid-nwjgxnjm>
                     <!--begin::Row-->
-                    <div class="row">
-                      <div class="col-4 text-center">
-                        <div id="sparkline-1" class="text-dark"></div>
-                        <div class="text-white">Visitors</div>
+                    <div class="row" data-astro-cid-nwjgxnjm>
+                      <div class="col-4 text-center" data-astro-cid-nwjgxnjm>
+                        <div id="sparkline-1" class="text-dark" data-astro-cid-nwjgxnjm></div>
+                        <div class="text-white" data-astro-cid-nwjgxnjm>Visitors</div>
                       </div>
-                      <div class="col-4 text-center">
-                        <div id="sparkline-2" class="text-dark"></div>
-                        <div class="text-white">Online</div>
+                      <div class="col-4 text-center" data-astro-cid-nwjgxnjm>
+                        <div id="sparkline-2" class="text-dark" data-astro-cid-nwjgxnjm></div>
+                        <div class="text-white" data-astro-cid-nwjgxnjm>Online</div>
                       </div>
-                      <div class="col-4 text-center">
-                        <div id="sparkline-3" class="text-dark"></div>
-                        <div class="text-white">Sales</div>
+                      <div class="col-4 text-center" data-astro-cid-nwjgxnjm>
+                        <div id="sparkline-3" class="text-dark" data-astro-cid-nwjgxnjm></div>
+                        <div class="text-white" data-astro-cid-nwjgxnjm>Sales</div>
                       </div>
                     </div>
                     <!--end::Row-->
@@ -1496,6 +1706,118 @@
       const sparkline3 = new ApexCharts(document.querySelector('#sparkline-3'), option_sparkline3);
       sparkline3.render();
     </script>
+    <!-- Chat functionality -->
+    <button class="chat-button" id="chatButton" data-astro-cid-nwjgxnjm>💬</button>
+    <div class="chat-window" id="chatWindow" data-astro-cid-nwjgxnjm>
+      <div class="chat-header" data-astro-cid-nwjgxnjm>
+        <h4 data-astro-cid-nwjgxnjm>AI Assistant</h4>
+      </div>
+      <div class="chat-messages" id="chatMessages" data-astro-cid-nwjgxnjm>
+        <div class="message bot" data-astro-cid-nwjgxnjm>
+          <p data-astro-cid-nwjgxnjm>Hello! How can I assist you today?</p>
+        </div>
+        <div class="message bot" data-astro-cid-nwjgxnjm>
+          <p data-astro-cid-nwjgxnjm>I'm here to help with your questions and needs.</p>
+        </div>
+      </div>
+      <div class="chat-input" data-astro-cid-nwjgxnjm>
+        <input
+          type="text"
+          id="chatInput"
+          placeholder="Type your message..."
+          data-astro-cid-nwjgxnjm
+        />
+      </div>
+    </div>
+
+    <!-- 3D Background with Three.js -->
+    <script type="module">
+      const w = document.getElementById('three-background');
+      if (w) {
+        let r = function () {
+          (requestAnimationFrame(r),
+            (m.rotation.y += 5e-4),
+            u.forEach((t, s) => {
+              ((t.rotation.x += 0.01 * (s + 1) * 0.1), (t.rotation.y += 0.01 * (s + 1) * 0.1));
+            }),
+            e.render(o, n));
+        };
+        const o = new THREE.Scene(),
+          n = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1e3),
+          e = new THREE.WebGLRenderer({ alpha: !0 });
+        (e.setSize(window.innerWidth, window.innerHeight),
+          e.setClearColor(0, 0),
+          w.append(e.domElement));
+        const c = new THREE.BufferGeometry(),
+          d = 5e3,
+          l = new Float32Array(d * 3);
+        for (let t = 0; t < d * 3; t++) l[t] = (Math.random() - 0.5) * 100;
+        c.setAttribute('position', new THREE.BufferAttribute(l, 3));
+        const h = new THREE.PointsMaterial({
+            color: 65535,
+            size: 0.5,
+            transparent: !0,
+            opacity: 0.8,
+          }),
+          m = new THREE.Points(c, h);
+        o.add(m);
+        const g = new THREE.BoxGeometry(1, 1, 1),
+          H = new THREE.MeshBasicMaterial({ color: 16711935, wireframe: !0 }),
+          u = [];
+        for (let t = 0; t < 10; t++) {
+          const s = new THREE.Mesh(g, H);
+          (s.position.set(
+            (Math.random() - 0.5) * 50,
+            (Math.random() - 0.5) * 50,
+            (Math.random() - 0.5) * 50,
+          ),
+            u.push(s),
+            o.add(s));
+        }
+        ((n.position.z = 30),
+          r(),
+          window.addEventListener('resize', () => {
+            ((n.aspect = window.innerWidth / window.innerHeight),
+              n.updateProjectionMatrix(),
+              e.setSize(window.innerWidth, window.innerHeight));
+          }));
+      }
+      const E = document.getElementById('chatButton'),
+        p = document.getElementById('chatWindow'),
+        a = document.getElementById('chatInput'),
+        i = document.getElementById('chatMessages');
+      E &&
+        p &&
+        E.addEventListener('click', () => {
+          p.classList.toggle('show');
+        });
+      a &&
+        i &&
+        a.addEventListener('keypress', (r) => {
+          if (r.key === 'Enter') {
+            const o = a.value;
+            if (o.trim() !== '') {
+              const n = document.createElement('div');
+              ((n.className = 'message user'),
+                (n.innerHTML = `<p>${o}</p>`),
+                i.append(n),
+                (a.value = ''),
+                (i.scrollTop = i.scrollHeight),
+                setTimeout(() => {
+                  const e = document.createElement('div');
+                  ((e.className = 'message bot'),
+                    (e.innerHTML = `<p>You said: ${o}</p>`),
+                    i.append(e),
+                    (i.scrollTop = i.scrollHeight));
+                }, 1e3));
+            }
+          }
+        });
+    </script>
+    <script
+      type="module"
+      src="/_astro/index.astro_astro_type_script_index_1_lang.zNy1Ngbt.js"
+    ></script>
     <!--end::Script-->
   </body>
   <!--end::Body-->
